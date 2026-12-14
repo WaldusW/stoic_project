@@ -1,12 +1,6 @@
-/* ============================================================
-   render.js  —  Builds all page content from content.js
-   ============================================================ */
 const Render = {
   lang: 'en',
 
-  /* ----------------------------------------------------------
-     INIT
-     ---------------------------------------------------------- */
   init() {
     this.lang = (window.I18n && I18n.currentLang) || 'en';
     const mount = document.getElementById('content');
@@ -19,9 +13,6 @@ const Render = {
     });
   },
 
-  /* ----------------------------------------------------------
-     TRANSLATION HELPER
-     ---------------------------------------------------------- */
   pick(obj, key) {
     if (!obj) return '';
     const value = obj[key];
@@ -38,10 +29,7 @@ const Render = {
     }[e] || e;
   },
 
-  /* ----------------------------------------------------------
-     ROUTER
-     ---------------------------------------------------------- */
-render(type) {
+  render(type) {
     const mount = document.getElementById('content');
     if (!mount) return;
     mount.innerHTML = '';
@@ -53,18 +41,12 @@ render(type) {
     else if (type === 'timeline') this.timeline(mount);
     else if (type === 'training') this.training(mount);
     else if (type === 'tests') this.tests(mount);
-},
+  },
 
-  /* ----------------------------------------------------------
-     CARD SHELL
-     ---------------------------------------------------------- */
   card(cls, era, bodyHTML) {
     return `<article class="content-card ${cls}" data-era="${era}">${bodyHTML}</article>`;
   },
 
-  /* ============================================================
-     THINKERS
-     ============================================================ */
   thinkers(mount) {
     mount.className = 'content-grid';
     mount.innerHTML = THINKERS.map(t => {
@@ -93,9 +75,6 @@ render(type) {
     }).join('');
   },
 
-  /* ============================================================
-     CONCEPTS
-     ============================================================ */
   concepts(mount) {
     mount.className = 'content-grid';
     mount.innerHTML = CONCEPTS.map(c => this.card('concept-card', c.era, `
@@ -108,9 +87,6 @@ render(type) {
       </div>`)).join('');
   },
 
-  /* ============================================================
-     QUOTES
-     ============================================================ */
   quotes(mount) {
     mount.className = 'quote-grid';
     const L = this.lang;
@@ -122,9 +98,6 @@ render(type) {
       </blockquote>`).join('');
   },
 
-  /* ============================================================
-     TEXTS
-     ============================================================ */
   texts(mount) {
     mount.className = 'content-grid';
     mount.innerHTML = TEXTS.map(t => this.card('text-card', t.era, `
@@ -138,9 +111,6 @@ render(type) {
       </div>`)).join('');
   },
 
-  /* ============================================================
-     EXERCISES
-     ============================================================ */
   exercises(mount) {
     mount.className = 'content-grid';
     mount.innerHTML = EXERCISES.map(e => this.card('exercise-card', e.era, `
@@ -152,9 +122,6 @@ render(type) {
       </div>`)).join('');
   },
 
-  /* ============================================================
-     TIMELINE (rich era sections)
-     ============================================================ */
   timeline(mount) {
     const L = this.lang;
     let html = '';
@@ -199,9 +166,163 @@ render(type) {
     mount.innerHTML = html;
   },
 
-  /* ============================================================
-     TESTS — quiz selector + loader
-     ============================================================ */
+  training(mount) {
+    const L = this.lang;
+    const p = TRAINING_PLAN;
+
+    let html = `
+      <section class="tp-intro">
+        <h1>${this.pick(p.intro, 'title')}</h1>
+        <p>${this.pick(p.intro, 'p1')}</p>
+        <p>${this.pick(p.intro, 'p2')}</p>
+      </section>
+    `;
+
+    html += `
+      <section class="tp-section">
+        <h2>${this.pick(p.domains, 'title')}</h2>
+        <p class="tp-subtitle">${this.pick(p.domains, 'subtitle')}</p>
+        <div class="tp-table-wrapper">
+          <table class="tp-table">
+            <thead>
+              <tr>
+                ${p.domains.headers[L].map(h => `<th>${h}</th>`).join('')}
+              </tr>
+            </thead>
+            <tbody>
+              ${p.domains.rows.map(r => `
+                <tr>
+                  <td class="tp-domain"><strong>${this.pick(r, 'domain')}</strong></td>
+                  <td>${this.pick(r, 'value')}</td>
+                  <td class="tp-concepts">${this.pick(r, 'concepts')}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    `;
+
+    html += `
+      <section class="tp-section">
+        <h2>${this.pick(p.clarifications, 'title')}</h2>
+        <p class="tp-subtitle">${this.pick(p.clarifications, 'subtitle')}</p>
+        <div class="tp-clarifications">
+          ${p.clarifications.items.map(item => `
+            <div class="tp-clarification-card">
+              <div class="tp-letter">${item.letter}</div>
+              <h3>${this.pick(item, 'title')}</h3>
+              <div class="tp-clar-block">
+                <strong>${L === 'uk' ? 'Обмеження:' : 'The Limitation:'}</strong>
+                <p>${this.pick(item, 'limitation')}</p>
+              </div>
+              <div class="tp-clar-block">
+                <strong>${L === 'uk' ? 'Ризик:' : 'The Risk:'}</strong>
+                <p>${this.pick(item, 'risk')}</p>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      </section>
+    `;
+
+    html += `
+      <section class="tp-section">
+        <h2>${this.pick(p.training, 'title')}</h2>
+        <p class="tp-subtitle">${this.pick(p.training, 'subtitle')}</p>
+
+        <div class="tp-daily">
+          <h3>${this.pick(p.training.daily, 'title')}</h3>
+          <div class="tp-daily-items">
+            ${p.training.daily.items.map((item, i) => `
+              <div class="tp-daily-item">
+                <div class="tp-daily-num">${i + 1}</div>
+                <div>
+                  <h4>${this.pick(item, 'title')}</h4>
+                  <p>${this.pick(item, 'text')}</p>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <div class="tp-weeks">
+          ${p.training.weeks.map(w => `
+            <div class="tp-week-card">
+              <div class="tp-week-header">
+                <span class="tp-week-num">${L === 'uk' ? 'Тиждень' : 'Week'} ${w.num}</span>
+                <h3>${this.pick(w, 'title')}</h3>
+              </div>
+              <div class="tp-week-body">
+                <div class="tp-week-row">
+                  <strong>${L === 'uk' ? 'Цільові сфери:' : 'Target Specialties:'}</strong>
+                  <span>${this.pick(w, 'target')}</span>
+                </div>
+                <div class="tp-week-row">
+                  <strong>${L === 'uk' ? 'Основна мета:' : 'Core Objective:'}</strong>
+                  <span>${this.pick(w, 'objective')}</span>
+                </div>
+                <div class="tp-week-row">
+                  <strong>${L === 'uk' ? 'Щоденна вправа:' : 'Daily Drill:'}</strong>
+                  <span>${this.pick(w, 'drill')}</span>
+                </div>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      </section>
+    `;
+
+    html += `
+      <section class="tp-section">
+        <h2>${this.pick(p.complementary, 'title')}</h2>
+        <p class="tp-subtitle">${this.pick(p.complementary, 'subtitle')}</p>
+        <div class="tp-table-wrapper">
+          <table class="tp-table">
+            <thead>
+              <tr>
+                ${p.complementary.headers[L].map(h => `<th>${h}</th>`).join('')}
+              </tr>
+            </thead>
+            <tbody>
+              ${p.complementary.rows.map(r => `
+                <tr>
+                  <td class="tp-domain"><strong>${this.pick(r, 'domain')}</strong></td>
+                  <td>${this.pick(r, 'discipline')}</td>
+                  <td>${this.pick(r, 'protocol')}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    `;
+
+    html += `
+      <section class="tp-section tp-sources">
+        <h2>${this.pick(p.sources, 'title')}</h2>
+        ${p.sources.sections.map(s => `
+          <div class="tp-source-group">
+            <h3>${this.pick(s, 'title')}</h3>
+            <ul class="tp-source-list">
+              ${s.items.map(item => `
+                <li>
+                  <a href="${item.link}" target="_blank" rel="noopener noreferrer">
+                    <strong>${this.pick(item, 'title')}</strong> ↗
+                  </a>
+                  <p>${this.pick(item, 'desc')}</p>
+                </li>
+              `).join('')}
+            </ul>
+          </div>
+        `).join('')}
+      </section>
+    `;
+
+    mount.className = 'training-page';
+    mount.innerHTML = html;
+  },
+
   tests(mount) {
     mount.className = 'test-container';
     mount.innerHTML = `
@@ -278,9 +399,6 @@ render(type) {
     });
   },
 
-  /* ============================================================
-     TEST GRADING + RESULTS TABLE + CHART + ADVICE
-     ============================================================ */
   bindTests(bank) {
     const answers = {};
     const L = this.lang;
@@ -448,174 +566,7 @@ render(type) {
       }
     });
   },
-  /* ============================================================
-     TRAINING PLAN PAGE
-     ============================================================ */
-  training(mount) {
-    const L = this.lang;
-    const p = TRAINING_PLAN;
 
-    // --- Introduction ---
-    let html = `
-      <section class="tp-intro">
-        <h1>${this.pick(p.intro, 'title')}</h1>
-        <p>${this.pick(p.intro, 'p1')}</p>
-        <p>${this.pick(p.intro, 'p2')}</p>
-      </section>
-    `;
-
-    // --- Domains Table ---
-    html += `
-      <section class="tp-section">
-        <h2>${this.pick(p.domains, 'title')}</h2>
-        <p class="tp-subtitle">${this.pick(p.domains, 'subtitle')}</p>
-        <div class="tp-table-wrapper">
-          <table class="tp-table">
-            <thead>
-              <tr>
-                ${p.domains.headers[L].map(h => `<th>${h}</th>`).join('')}
-              </tr>
-            </thead>
-            <tbody>
-              ${p.domains.rows.map(r => `
-                <tr>
-                  <td class="tp-domain"><strong>${this.pick(r, 'domain')}</strong></td>
-                  <td>${this.pick(r, 'value')}</td>
-                  <td class="tp-concepts">${this.pick(r, 'concepts')}</td>
-                </tr>
-              `).join('')}
-            </tbody>
-          </table>
-        </div>
-      </section>
-    `;
-
-    // --- Clarifications ---
-    html += `
-      <section class="tp-section">
-        <h2>${this.pick(p.clarifications, 'title')}</h2>
-        <p class="tp-subtitle">${this.pick(p.clarifications, 'subtitle')}</p>
-        <div class="tp-clarifications">
-          ${p.clarifications.items.map(item => `
-            <div class="tp-clarification-card">
-              <div class="tp-letter">${item.letter}</div>
-              <h3>${this.pick(item, 'title')}</h3>
-              <div class="tp-clar-block">
-                <strong>${L === 'uk' ? 'Обмеження:' : 'The Limitation:'}</strong>
-                <p>${this.pick(item, 'limitation')}</p>
-              </div>
-              <div class="tp-clar-block">
-                <strong>${L === 'uk' ? 'Ризик:' : 'The Risk:'}</strong>
-                <p>${this.pick(item, 'risk')}</p>
-              </div>
-            </div>
-          `).join('')}
-        </div>
-      </section>
-    `;
-
-    // --- 4-Week Training ---
-    html += `
-      <section class="tp-section">
-        <h2>${this.pick(p.training, 'title')}</h2>
-        <p class="tp-subtitle">${this.pick(p.training, 'subtitle')}</p>
-
-        <div class="tp-daily">
-          <h3>${this.pick(p.training.daily, 'title')}</h3>
-          <div class="tp-daily-items">
-            ${p.training.daily.items.map((item, i) => `
-              <div class="tp-daily-item">
-                <div class="tp-daily-num">${i + 1}</div>
-                <div>
-                  <h4>${this.pick(item, 'title')}</h4>
-                  <p>${this.pick(item, 'text')}</p>
-                </div>
-              </div>
-            `).join('')}
-          </div>
-        </div>
-
-        <div class="tp-weeks">
-          ${p.training.weeks.map(w => `
-            <div class="tp-week-card">
-              <div class="tp-week-header">
-                <span class="tp-week-num">${L === 'uk' ? 'Тиждень' : 'Week'} ${w.num}</span>
-                <h3>${this.pick(w, 'title')}</h3>
-              </div>
-              <div class="tp-week-body">
-                <div class="tp-week-row">
-                  <strong>${L === 'uk' ? 'Цільові сфери:' : 'Target Specialties:'}</strong>
-                  <span>${this.pick(w, 'target')}</span>
-                </div>
-                <div class="tp-week-row">
-                  <strong>${L === 'uk' ? 'Основна мета:' : 'Core Objective:'}</strong>
-                  <span>${this.pick(w, 'objective')}</span>
-                </div>
-                <div class="tp-week-row">
-                  <strong>${L === 'uk' ? 'Щоденна вправа:' : 'Daily Drill:'}</strong>
-                  <span>${this.pick(w, 'drill')}</span>
-                </div>
-              </div>
-            </div>
-          `).join('')}
-        </div>
-      </section>
-    `;
-
-    // --- Complementary Table ---
-    html += `
-      <section class="tp-section">
-        <h2>${this.pick(p.complementary, 'title')}</h2>
-        <p class="tp-subtitle">${this.pick(p.complementary, 'subtitle')}</p>
-        <div class="tp-table-wrapper">
-          <table class="tp-table">
-            <thead>
-              <tr>
-                ${p.complementary.headers[L].map(h => `<th>${h}</th>`).join('')}
-              </tr>
-            </thead>
-            <tbody>
-              ${p.complementary.rows.map(r => `
-                <tr>
-                  <td class="tp-domain"><strong>${this.pick(r, 'domain')}</strong></td>
-                  <td>${this.pick(r, 'discipline')}</td>
-                  <td>${this.pick(r, 'protocol')}</td>
-                </tr>
-              `).join('')}
-            </tbody>
-          </table>
-        </div>
-      </section>
-    `;
-
-    // --- Sources ---
-    html += `
-      <section class="tp-section tp-sources">
-        <h2>${this.pick(p.sources, 'title')}</h2>
-        ${p.sources.sections.map(s => `
-          <div class="tp-source-group">
-            <h3>${this.pick(s, 'title')}</h3>
-            <ul class="tp-source-list">
-              ${s.items.map(item => `
-                <li>
-                  <a href="${item.link}" target="_blank" rel="noopener noreferrer">
-                    <strong>${this.pick(item, 'title')}</strong> ↗
-                  </a>
-                  <p>${this.pick(item, 'desc')}</p>
-                </li>
-              `).join('')}
-            </ul>
-          </div>
-        `).join('')}
-      </section>
-    `;
-
-    mount.className = 'training-page';
-    mount.innerHTML = html;
-  },
-  /* ============================================================
-     ERA FILTER & SEARCH (called by main.js)
-     ============================================================ */
   applyEra(era) {
     document.querySelectorAll('#content .content-card, #content .quote-card, #content .timeline-item')
       .forEach(c => {

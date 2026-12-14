@@ -1,6 +1,7 @@
 /* ============================================================
-   LEARNING CONTENT (bilingual)  —  en / uk
+   CONTENT DATA — All learning materials
    ============================================================ */
+
 const THINKERS = [
   { id:'zeno', era:'ancient', photo:'zeno.jpg', image:'linear-gradient(135deg,#5B7B7A,#3D5554)',
     title:{en:'Zeno of Citium', uk:'Зенон із Кітіону'},
@@ -120,7 +121,7 @@ const CONCEPTS = [
     summary:{en:'Remember you will die. Not morbid — a reminder to value the present and stop wasting time.',
              uk:'Пам\'ятай, що помреш. Не похмуро, а нагадування цінувати теперішнє й не марнувати час.'},
     detail:{en:'Seneca: "You act as if you were to live forever... while life is slipping away."',
-            uk:'Сенека: "Ти живеш так, ніби маєш жити вічно... хоча життя вислизає."' } },
+            uk:'Сенека: "Ти живеш так, ніби маєш жити вічно... хоча життя вислизає."'} },
   { id:'apatheia', era:'ancient', title:{en:'Apatheia', uk:'Апатейя (безстрастя)'},
     summary:{en:'Freedom from the "passions" — destructive, irrational emotions like rage and terror.',
              uk:'Звільнення від "пристрастей" — руйнівних, ірраціональних емоцій, як гнів і жах.'},
@@ -144,7 +145,6 @@ const CONCEPTS = [
 ];
 
 const QUOTES = [
-  /* ================= ANCIENT (Early Stoa) — 20 ================= */
   { era:'ancient', author:'Zeno of Citium', source:'DL 7.1',
     en:'We have two ears and one mouth, so we should listen more than we speak.',
     uk:'У нас два вуха й один рот, тож слухаймо більше, ніж говоримо.' },
@@ -205,8 +205,6 @@ const QUOTES = [
   { era:'ancient', author:'Early Stoa', source:'Fragment',
     en:'Reason alone makes us superior to the beasts.',
     uk:'Лише розум робить нас вищими за звірів.' },
-
-  /* ================= ROMAN (Middle & Imperial Stoa) — 15 ================= */
   { era:'roman', author:'Seneca', source:'Letters 13',
     en:'We suffer more often in imagination than in reality.',
     uk:'Уяві ми страждаємо частіше, ніж насправді.' },
@@ -252,8 +250,6 @@ const QUOTES = [
   { era:'roman', author:'Musonius Rufus', source:'Lecture 3',
     en:'Women have the same rational capacity as men and should study philosophy.',
     uk:'Жінки мають таку саму раціональну здатність, як і чоловіки, і повинні вивчати філософію.' },
-
-  /* ================= MODERN (Revival & Practice) — 20 ================= */
   { era:'modern', author:'Pierre Hadot', source:'Philosophy as a Way of Life',
     en:'Philosophy is a way of life, not merely a discourse.',
     uk:'Філософія — це спосіб життя, а не лише дискурс.' },
@@ -316,34 +312,33 @@ const QUOTES = [
     uk:'Теперішній момент — єдине, що справді належить нам.' }
 ];
 
-
 const TEXTS = [
-  { id:'meditations', era:'roman', author:'Marcus Aurelius', source:'https://www.gutenberg.org/ebooks/2680', title:{en:'Meditations', uk:'Роздуми'},
+  { id:'meditations', era:'roman', author:'Marcus Aurelius', title:{en:'Meditations', uk:'Роздуми'},
     summary:{en:'Private notebooks of a Roman emperor — the most personal Stoic book ever written.',
              uk:'Приватні нотатки римського імператора — найособистіша стоїчна книга.'},
     detail:{en:'12 books of short reflections. Read slowly, a few passages a day, as a mirror for your own thoughts.',
             uk:'12 книг коротких роздумів. Читайте повільно, по кілька уривків на день, як дзеркало власних думок.'} },
-  { id:'letters', era:'roman', author:'Seneca', source:'https://en.wikisource.org/wiki/Moral_letters_to_Lucilius', title:{en:'Letters to Lucilius', uk:'Листи до Луцілія'},
+  { id:'letters', era:'roman', author:'Seneca', title:{en:'Letters to Lucilius', uk:'Листи до Луцілія'},
     summary:{en:'124 letters on friendship, death, time, wealth and the good life.',
              uk:'124 листи про дружбу, смерть, час, багатство та добре життя.'},
     detail:{en:'The best entry point to Stoicism for modern readers. Each letter is a short, vivid lesson.',
             uk:'Найкращий вхід у стоїцизм для сучасного читача. Кожен лист — короткий яскравий урок.'} },
-  { id:'discourses', era:'roman', author:'Epictetus', source:'https://www.gutenberg.org/ebooks/10661', title:{en:'Discourses', uk:'Бесіди'},
+  { id:'discourses', era:'roman', author:'Epictetus', title:{en:'Discourses', uk:'Бесіди'},
     summary:{en:'Recorded lectures, full of dialogue and sharp reasoning.',
              uk:'Записані лекції, сповнені діалогу й гострої аргументації.'},
     detail:{en:'Four books survive. Demanding but the richest source of Epictetus\' teaching.',
             uk:'Збереглося чотири книги. Складні, але найбагатше джерело вчення Епіктета.'} },
-  { id:'enchiridion', era:'roman', author:'Epictetus', source:'https://www.gutenberg.org/ebooks/45109', title:{en:'Enchiridion (Handbook)', uk:'Енхірідіон (Посібник)'},
+  { id:'enchiridion', era:'roman', author:'Epictetus', title:{en:'Enchiridion (Handbook)', uk:'Енхірідіон (Посібник)'},
     summary:{en:'A tiny manual of practical rules for living.',
              uk:'Крихітний посібник практичних правил життя.'},
     detail:{en:'53 short sections. Perfect for memorization and daily review.',
             uk:'53 короткі розділи. Ідеальний для запам\'ятовування та щоденного повторення.'} },
-  { id:'brevitate', era:'roman', author:'Seneca', source:'https://en.wikisource.org/wiki/Moral_essays/Volume_2/On_the_shortness_of_life', title:{en:'On the Shortness of Life', uk:'Про короткість життя'},
+  { id:'brevitate', era:'roman', author:'Seneca', title:{en:'On the Shortness of Life', uk:'Про короткість життя'},
     summary:{en:'A fierce essay against wasting time.',
              uk:'Палкий есе проти марнування часу.'},
     detail:{en:'Read in one sitting. A wake‑up call about how we spend our days.',
             uk:'Читається за один присід. Пробудження про те, як ми проводимо дні.'} },
-  { id:'ira', era:'roman', author:'Seneca', source:'https://en.wikisource.org/wiki/Moral_essays/Volume_1/On_Anger', title:{en:'On Anger', uk:'Про гнів'},
+  { id:'ira', era:'roman', author:'Seneca', title:{en:'On Anger', uk:'Про гнів'},
     summary:{en:'Three books analyzing anger and how to tame it.',
              uk:'Три книги, що аналізують гнів і як його приборкати.'},
     detail:{en:'Surprisingly modern psychology of emotion and impulse control.',
@@ -516,425 +511,7 @@ const TIMELINE = {
 };
 
 /* ============================================================
-   MODERN STOICISM QUIZ (40 scenario-based questions)
-   Era: modern — contemporary applications
-   ============================================================ */
-const MODERN_QUIZ = [
-  { era:'modern', q:{en:'You spend two hours doomscrolling outrage posts and feel exhausted and bitter. How would a Stoic view this?', uk:'Ви дві години гортаєте обурливі дописи і почуваєтеся виснаженим. Як би це розглянув стоїк?'},
-    o:[{en:'The headline is an external impression; your prolonged outrage is an assent you chose.', uk:'Заголовок — зовнішнє враження; ваше тривале обурення — це згода, яку ви обрали.'},
-       {en:'Social media companies control your emotions, so it is not your fault.', uk:'Соцмережі контролюють ваші емоції, тож це не ваша провина.'},
-       {en:'Your reaction proves you care deeply about justice.', uk:'Ваша реакція доводить, що ви глибоко дбаєте про справедливість.'},
-       {en:'The news is always biased, so you should ignore it completely.', uk:'Новини завжди упереджені, тому їх треба повністю ігнорувати.'}], c:0 },
-
-  { era:'modern', q:{en:'A colleague gets promoted ahead of you despite your long hours. Which response aligns with Stoic ethics?', uk:'Колегу підвищили перед вами, попри ваші довгі години роботи. Яка реакція відповідає стоїчній етиці?'},
-    o:[{en:'Demand an explanation from your boss immediately.', uk:'Негайно вимагати пояснення від начальника.'},
-       {en:'Focus on your craft, honesty, and fairness while treating the promotion as outside your full control.', uk:'Зосередитись на майстерності, чесності та справедливості, сприймаючи підвищення як те, що не повністю в вашій владі.'},
-       {en:'Work twice as hard to prove them wrong next time.', uk:'Працювати вдвічі більше, щоб наступного разу довести їхню неправоту.'},
-       {en:'Quit and find a better job where effort is rewarded.', uk:'Звільнитися і знайти кращу роботу, де зусилля винагороджуються.'}], c:1 },
-
-  { era:'modern', q:{en:'You constantly check notification badges during focused work. Which Stoic habit counters this?', uk:'Ви постійно перевіряєте сповіщення під час роботи. Яка стоїчна звичка цьому протидіє?'},
-    o:[{en:'Multitasking more efficiently.', uk:'Багатозадачність.'},
-       {en:'Deliberately setting boundaries on impulses to train self-restraint and attention.', uk:'Свідомо встановлювати межі імпульсам, тренуючи стриманість і увагу.'},
-       {en:'Checking notifications only once per hour.', uk:'Перевіряти сповіщення лише раз на годину.'},
-       {en:'Turning off your phone completely during work.', uk:'Повністю вимкнути телефон під час роботи.'}], c:1 },
-
-  { era:'modern', q:{en:'A market downturn shrinks your savings before a planned expense. How does a Stoic frame this?', uk:'Ринковий спад скоротив ваші заощадження перед запланованою витратою. Як стоїк це розгляне?'},
-    o:[{en:'Money is a preferred indifferent that can be lost; your character and adaptability are not.', uk:'Гроші — переважне байдуже, яке можна втратити; ваш характер і адаптивність — ні.'},
-       {en:'Financial loss is always a true evil that must be avoided.', uk:'Фінансова втрата — завжди справжнє зло, якого треба уникати.'},
-       {en:'You should have invested more aggressively.', uk:'Треба було інвестувати агресивніше.'},
-       {en:'Money does not matter at all to a wise person.', uk:'Гроші взагалі не мають значення для мудрої людини.'}], c:0 },
-
-  { era:'modern', q:{en:'You are stuck in heavy traffic on the way to an appointment. What is the most Stoic response?', uk:'Ви застрягли в заторах по дорозі на зустріч. Яка найстоїчніша реакція?'},
-    o:[{en:'Honk and complain to release your frustration.', uk:'Сигналити і скаржитися, щоб випустити фрустрацію.'},
-       {en:'Accept the delay as given and use the time to reflect, listen thoughtfully, or practice patience.', uk:'Прийняти затримку як даність і використати час для роздумів, уважного слухання чи практики терпіння.'},
-       {en:'Call ahead and cancel the appointment entirely.', uk:'Зателефонувати і повністю скасувати зустріч.'},
-       {en:'Blame the city planners for poor infrastructure.', uk:'Звинуватити міських планувальників за погану інфраструктуру.'}], c:1 },
-
-  { era:'modern', q:{en:'Someone leaves a harsh, unfair comment on your creative work online. How would a Stoic evaluate it?', uk:'Хтось залишив жорстокий несправедливий коментар під вашою творчою роботою. Як би стоїк його оцінив?'},
-    o:[{en:'Delete the comment and block the person immediately.', uk:'Видалити коментар і заблокувати людину негайно.'},
-       {en:'Respond with equal harshness to defend your reputation.', uk:'Відповісти з такою ж жорстокістю, щоб захистити репутацію.'},
-       {en:'Extract any useful critique, disregard insults as mere opinions, and keep working steadily.', uk:'Виділити будь-яку корисну критику, відкинути образи як прості думки і продовжувати працювати.'},
-       {en:'Ignore all feedback to protect your creative vision.', uk:'Ігнорувати всі відгуки, щоб захистити творче бачення.'}], c:2 },
-
-  { era:'modern', q:{en:'You feel overwhelmed by a long to-do list and keep putting off the hardest task. Which Stoic approach helps?', uk:'Ви почуваєтеся перевантаженим довгим списком справ і відкладаєте найскладніше завдання. Який стоїчний підхід допоможе?'},
-    o:[{en:'Focus on doing the next right action in the present moment rather than carrying the whole future at once.', uk:'Зосередитись на наступній правильній дії в теперішньому моменті, а не нести все майбутнє одразу.'},
-       {en:'Do the easiest tasks first to build momentum.', uk:'Виконувати найпростіші завдання спочатку, щоб набрати імпульс.'},
-       {en:'Delegate the hardest task to someone else.', uk:'Делегувати найскладніше завдання комусь іншому.'},
-       {en:'Remove the hardest task from the list entirely.', uk:'Повністю видалити найскладніше завдання зі списку.'}], c:0 },
-
-  { era:'modern', q:{en:'A close friend is going through a painful breakup and vents repeatedly. How does Stoic care apply?', uk:'Близький друг переживає болісне розставання і постійно скаржиться. Як застосувати стоїчну турботу?'},
-    o:[{en:'Listen with genuine care and steady support without absorbing their despair as your own crisis.', uk:'Слухати з щирою турботою і стійкою підтримкою, не поглинаючи їхній відчай як власну кризу.'},
-       {en:'Tell them to stop complaining and move on.', uk:'Сказати їм припинити скаржитися і рухатися далі.'},
-       {en:'Absorb their pain fully to show empathy.', uk:'Повністю поглинути їхній біль, щоб проявити емпатію.'},
-       {en:'Avoid them until they feel better.', uk:'Уникати їх, поки їм не стане краще.'}], c:0 },
-
-  { era:'modern', q:{en:'Before a major interview, you imagine everything that could go wrong. How does Stoic premeditatio malorum differ from anxious catastrophizing?', uk:'Перед важливою співбесідою ви уявляєте все, що може піти не так. Чим стоїчна premeditatio malorum відрізняється від тривожного катастрофізування?'},
-    o:[{en:'It calmly prepares practical responses and reminds you that setbacks are manageable, rather than spiraling in fear.', uk:'Вона спокійно готує практичні відповіді і нагадує, що setbacks керовані, замість того щоб занурюватися в страх.'},
-       {en:'It eliminates all anxiety by guaranteeing success.', uk:'Вона усуває всю тривогу, гарантуючи успіх.'},
-       {en:'It focuses only on worst-case scenarios to prepare for disaster.', uk:'Вона фокусується лише на найгірших сценаріях, готуючись до катастрофи.'},
-       {en:'It replaces anxiety with complete indifference.', uk:'Вона замінює тривогу повною байдужістю.'}], c:0 },
-
-  { era:'modern', q:{en:'You bought an expensive gadget on impulse because everyone online praised it, and now regret it. What lesson does Stoicism highlight?', uk:'Ви купили дорогий гаджет імпульсивно, бо всі в інтернеті його хвалили, і тепер шкодуєте. Який урок виділяє стоїцизм?'},
-    o:[{en:'Social hype and desire can masquerade as need; pause before giving assent to impulses.', uk:'Соціальний ажіотаж і бажання можуть маскуватися під потребу; пауза перед тим, як дати згоду імпульсам.'},
-       {en:'You should never buy expensive items.', uk:'Ніколи не слід купувати дорогі речі.'},
-       {en:'Online reviews are always unreliable.', uk:'Онлайн-відгуки завжди ненадійні.'},
-       {en:'Regret is a sign of poor character.', uk:'Шкода — ознака поганого характеру.'}], c:0 },
-
-  { era:'modern', q:{en:'A family argument escalates over minor misunderstandings. Which Stoic principle helps de-escalate?', uk:'Сімейна сварка загострюється через незначні непорозуміння. Який стоїчний принцип допоможе?'},
-    o:[{en:'Win the argument with better logic.', uk:'Виграти суперечку кращою логікою.'},
-       {en:'Pause before replying, check your own anger, and seek fairness rather than winning.', uk:'Пауза перед відповіддю, перевірка власного гніву і пошук справедливості замість перемоги.'},
-       {en:'Walk away from the conversation entirely.', uk:'Повністю вийти з розмови.'},
-       {en:'Apologize immediately to end the conflict.', uk:'Негайно вибачитися, щоб закінчити конфлікт.'}], c:1 },
-
-  { era:'modern', q:{en:'You feel burned out from saying "yes" to every request. How does Stoicism guide setting boundaries?', uk:'Ви вигоріли, кажучи "так" кожному проханню. Як стоїцизм спрямовує встановлення меж?'},
-    o:[{en:'Say "no" to everything to protect your peace.', uk:'Казати "ні" всьому, щоб захистити спокій.'},
-       {en:'Prioritize your core duties and capacity honestly so you can act reliably rather than resentfully.', uk:'Чесно визначати пріоритети основних обов\'язків і можливостей, щоб діяти надійно, а не з образою.'},
-       {en:'Accept that burnout is inevitable in modern life.', uk:'Прийняти, що вигорання неминуче в сучасному житті.'},
-       {en:'Ask others to reduce their demands on you.', uk:'Попросити інших зменшити вимоги до вас.'}], c:1 },
-
-  { era:'modern', q:{en:'You make a careless error on an important project. How does a Stoic treat the mistake?', uk:'Ви припустилися необережної помилки у важливому проєкті. Як стоїк ставиться до помилки?'},
-    o:[{en:'Own it plainly, fix what can be fixed, learn the lesson, and avoid self-flagellation.', uk:'Визнати її plainly, виправити що можна, засвоїти урок і уникати самобичування.'},
-       {en:'Blame external circumstances for the error.', uk:'Звинуватити зовнішні обставини за помилку.'},
-       {en:'Punish yourself to ensure it never happens again.', uk:'Покарати себе, щоб це ніколи не повторилося.'},
-       {en:'Hide the mistake to protect your reputation.', uk:'Приховати помилку, щоб захистити репутацію.'}], c:0 },
-
-  { era:'modern', q:{en:'You keep comparing your life to peers on social media. How does Stoicism address this?', uk:'Ви постійно порівнюєте своє життя з однолітками в соцмережах. Як стоїцизм це вирішує?'},
-    o:[{en:'Delete all social media accounts.', uk:'Видалити всі акаунти в соцмережах.'},
-       {en:'Judge your life by your own character and choices rather than curated external snapshots of others.', uk:'Оцінювати своє життя за власним характером і вибором, а не за курованими зовнішніми знімками інших.'},
-       {en:'Remember that social media shows only highlights.', uk:'Пам\'ятати, що соцмережі показують лише найкраще.'},
-       {en:'Focus on outperforming your peers.', uk:'Зосередитись на тому, щоб перевершити однолітків.'}], c:1 },
-
-  { era:'modern', q:{en:'A flight is cancelled and you are stranded overnight. Which Stoic mindset helps?', uk:'Рейс скасували, і ви застрягли на ніч. Який стоїчний mindset допоможе?'},
-    o:[{en:'Treat the disrupted plan as a real situation to navigate calmly, adjusting logistics without drama.', uk:'Сприймати зруйнований план як реальну ситуацію, яку треба спокійно вирішити, коригуючи логістику без драми.'},
-       {en:'Complain loudly to airline staff to get compensation.', uk:'Голосно скаржитися персоналу авіакомпанії для отримання компенсації.'},
-       {en:'Accept that the universe is against you.', uk:'Прийняти, що всесвіт проти вас.'},
-       {en:'Book the most expensive hotel to comfort yourself.', uk:'Забронювати найдорожчий готель для комфорту.'}], c:0 },
-
-  { era:'modern', q:{en:'You are about to speak up against an unethical shortcut at work. Which Stoic virtue is most central?', uk:'Ви збираєтесь виступити проти неетичного shortcut на роботі. Яка стоїчна чеснота найважливіша?'},
-    o:[{en:'Temperance — moderating your response.', uk:'Помірність — пом\'якшення вашої реакції.'},
-       {en:'Courage paired with justice — doing what is right despite social discomfort.', uk:'Мужність у парі зі справедливістю — робити правильне попри соціальний дискомфорт.'},
-       {en:'Wisdom — analyzing all possible outcomes.', uk:'Мудрість — аналіз усіх можливих результатів.'},
-       {en:'Patience — waiting for the right moment.', uk:'Терпіння — очікування слушного моменту.'}], c:1 },
-
-  { era:'modern', q:{en:'You wake up anxious about an uncertain future a year from now. How does a Stoic reframe this?', uk:'Ви прокидаєтесь тривожним через невизначене майбутнє через рік. Як стоїк це переформулює?'},
-    o:[{en:'Separate what you can prepare for today from hypothetical scenarios that have not happened.', uk:'Відокремити те, до чого можна готуватися сьогодні, від гіпотетичних сценаріїв, які ще не сталися.'},
-       {en:'Create detailed plans for every possible outcome.', uk:'Створити детальні плани для кожного можливого результату.'},
-       {en:'Accept that anxiety is a natural human response.', uk:'Прийняти, що тривога — природна людська реакція.'},
-       {en:'Focus only on the present and ignore the future entirely.', uk:'Фокусуватися лише на теперішньому і повністю ігнорувати майбутнє.'}], c:0 },
-
-  { era:'modern', q:{en:'You receive praise for a modest contribution. How does a Stoic keep balance?', uk:'Ви отримуєте похвалу за скромний внесок. Як стоїк зберігає баланс?'},
-    o:[{en:'Receive goodwill politely without letting praise inflate your ego or make you dependent on applause.', uk:'Прийняти доброзичливість ввічливо, не дозволяючи похвалі роздувати его або робити залежним від оплесків.'},
-       {en:'Deflect the praise to others.', uk:'Перенаправити похвалу на інших.'},
-       {en:'Use the praise as motivation to do more.', uk:'Використати похвалу як мотивацію робити більше.'},
-       {en:'Reject the praise as meaningless.', uk:'Відкинути похвалу як безглузду.'}], c:0 },
-
-  { era:'modern', q:{en:'A long-term personal goal takes months of quiet, unglamorous repetition. How does Stoicism help?', uk:'Довгострокова особиста ціль вимагає місяців тихої, непривабливої повторюваності. Як стоїцизм допомагає?'},
-    o:[{en:'Value steady, disciplined practice itself as meaningful rather than waiting for instant gratification.', uk:'Цінувати стійку, дисципліновану практику саму по собі як значущу, замість того щоб чекати миттєвого задоволення.'},
-       {en:'Set smaller milestones to stay motivated.', uk:'Встановлювати менші віхи для мотивації.'},
-       {en:'Reward yourself after each session.', uk:'Нагороджувати себе після кожного сеансу.'},
-       {en:'Focus on the end result to stay inspired.', uk:'Фокусуватися на кінцевому результаті для натхнення.'}], c:0 },
-
-  { era:'modern', q:{en:'You feel irritated by a family member\'s repetitive habits. How does Marcus Aurelius\'s perspective apply?', uk:'Ви дратуєтесь через повторювані звички члена родини. Як застосувати перспективу Марка Аврелія?'},
-    o:[{en:'Remember your own flaws and habits, and respond with patience and shared humanity.', uk:'Пам\'ятати власні вади і звички і відповідати з терпінням та спільною людяністю.'},
-       {en:'Confront them directly about their habits.', uk:'Прямо конфронтувати з ними щодо їхніх звичок.'},
-       {en:'Avoid spending time with them.', uk:'Уникати часу з ними.'},
-       {en:'Accept that people cannot change.', uk:'Прийняти, що люди не можуть змінитися.'}], c:0 },
-
-  { era:'modern', q:{en:'You have a health setback that pauses your workout routine. What is the Stoic response?', uk:'У вас здоров\'ятий setback, який перериває тренування. Яка стоїчна реакція?'},
-    o:[{en:'Respect recovery needs, adapt to what you can safely do, and train your mental steadiness.', uk:'Поважати потреби відновлення, адаптуватися до того, що можна безпечно робити, і тренувати розумову стійкість.'},
-       {en:'Push through the pain to maintain discipline.', uk:'Прорватися через біль для підтримки дисципліни.'},
-       {en:'Abandon the routine entirely until fully recovered.', uk:'Повністю залишити рутину до повного одужання.'},
-       {en:'Feel angry at your body for failing you.', uk:'Злитися на своє тіло за те, що воно підвело.'}], c:0 },
-
-  { era:'modern', q:{en:'You face a tough decision with no guaranteed outcome. How does a Stoic decide?', uk:'Ви стикаєтесь з важким рішенням без гарантованого результату. Як стоїк вирішує?'},
-    o:[{en:'Weigh facts and duties rationally, choose the most virtuous option, and accept the outcome.', uk:'Раціонально зважити факти і обов\'язки, обрати найчесніший варіант і прийняти результат.'},
-       {en:'Flip a coin to avoid responsibility.', uk:'Підкинути монету, щоб уникнути відповідальності.'},
-       {en:'Choose the option with the highest potential reward.', uk:'Обрати варіант з найвищою потенційною нагородою.'},
-       {en:'Delay the decision until more information appears.', uk:'Відкласти рішення до появи більшої інформації.'}], c:0 },
-
-  { era:'modern', q:{en:'During a busy week, you notice you have been rushing through meals and conversations. What Stoic practice helps?', uk:'Протягом зайнятого тижня ви помічаєте, що поспішаєте через їжу і розмови. Яка стоїчна практика допоможе?'},
-    o:[{en:'Slowing down to pay full attention to one thing at a time and reviewing the day honestly at night.', uk:'Уповільнитися, щоб приділяти повну увагу одній речі за раз, і чесно переглядати день ввечері.'},
-       {en:'Scheduling every minute of your day.', uk:'Планувати кожну хвилину дня.'},
-       {en:'Taking a full day off to recover.', uk:'Взяти повний вихідний для відновлення.'},
-       {en:'Multitasking more efficiently.', uk:'Багатозадачність.'}], c:0 },
-
-  { era:'modern', q:{en:'A rumor spreads about you at work. How does a Stoic handle reputation?', uk:'Чутки поширюються про вас на роботі. Як стоїк ставиться до репутації?'},
-    o:[{en:'Clarify facts calmly where appropriate, keep your conduct honorable, and do not let gossip control your peace.', uk:'Спокійно уточнити факти де доречно, зберігати чесну поведінку і не дозволяти пліткам контролювати спокій.'},
-       {en:'Confront everyone who heard the rumor.', uk:'Конфронтувати з усіма, хто чув чутки.'},
-       {en:'Ignore it completely and hope it passes.', uk:'Повністю ігнорувати і сподіватися, що пройде.'},
-       {en:'Spread a counter-rumor to defend yourself.', uk:'Поширити контр-чутки для захисту.'}], c:0 },
-
-  { era:'modern', q:{en:'You feel envious when a friend achieves something you wanted. How can Stoicism transform that feeling?', uk:'Ви відчуваєте заздрість, коли друг досягає того, чого хотіли ви. Як стоїцизм може трансформувати це?'},
-    o:[{en:'Examine what you actually desire, wish your friend well, and focus on your own disciplined steps.', uk:'Дослідити, чого ви насправді бажаєте, побажати другу добра і зосередитись на власних дисциплінованих кроках.'},
-       {en:'Suppress the envy and pretend you are happy.', uk:'Придушити заздрість і вдавати, що ви раді.'},
-       {en:'Distance yourself from the friend.', uk:'Дистанціюватися від друга.'},
-       {en:'Work harder to achieve it first.', uk:'Працювати більше, щоб досягти цього першим.'}], c:0 },
-
-  { era:'modern', q:{en:'You are learning a difficult new skill and feel foolish making beginner mistakes. How does Epictetus\'s view apply?', uk:'Ви вивчаєте новий складний навык і почуваєтеся дурним через помилки початківця. Як застосувати погляд Епіктета?'},
-    o:[{en:'Accept being a beginner as part of training—nobody masters a skill without practicing and stumbling.', uk:'Прийняти бути початківцем як частину тренування — ніхто не опановує навык без практики і помилок.'},
-       {en:'Find a different skill that comes more naturally.', uk:'Знайти інший навык, який дається легше.'},
-       {en:'Hide your mistakes from others.', uk:'Приховувати свої помилки від інших.'},
-       {en:'Expect to master it quickly with enough effort.', uk:'Очікувати швидкого опанування за достатніх зусиль.'}], c:0 },
-
-  { era:'modern', q:{en:'A global crisis makes you feel helpless. How does Stoicism help you act constructively?', uk:'Глобальна криза змушує вас почуватися безпорадним. Як стоїцизм допомагає діяти конструктивно?'},
-    o:[{en:'Accept the scale of what you cannot control alone, and do what is right and helpful in your immediate sphere.', uk:'Прийняти масштаб того, що неможливо контролювати наодинці, і робити правильне і корисне у своїй безпосередній сфері.'},
-       {en:'Focus only on global solutions.', uk:'Фокусуватися лише на глобальних рішеннях.'},
-       {en:'Withdraw from all news and social engagement.', uk:'Відсторонитися від усіх новин і соціальної участі.'},
-       {en:'Blame those in power for the crisis.', uk:'Звинуватити владу за кризу.'}], c:0 },
-
-  { era:'modern', q:{en:'You are tempted to cut corners on a promise because no one is watching. What does a Stoic value?', uk:'Ви спокушаєтесь зрізати кути в обіцянці, бо ніхто не дивиться. Що цінує стоїк?'},
-    o:[{en:'Keeping your word because integrity matters even when unobserved.', uk:'Дотримуватися слова, бо цілісність важлива навіть коли не спостерігають.'},
-       {en:'The practical outcome of the promise.', uk:'Практичний результат обіцянки.'},
-       {en:'Whether anyone will ever find out.', uk:'Чи дізнається хтось коли-небудь.'},
-       {en:'The efficiency of the shortcut.', uk:'Ефективність shortcut.'}], c:0 },
-
-  { era:'modern', q:{en:'You feel restless and dissatisfied even when basic needs are met. How does Seneca analyze this?', uk:'Ви почуваєтеся неспокійним і незадоволеним навіть коли базові потреби задоволені. Як Сенека це аналізує?'},
-    o:[{en:'Discontent often comes from chasing endless wants rather than training gratitude and clear priorities.', uk:'Незадоволеність часто походить від переслідування нескінченних бажань замість тренування вдячності і чітких пріоритетів.'},
-       {en:'Human nature is inherently dissatisfied.', uk:'Людська природа внутрішньо незадоволена.'},
-       {en:'You need more material comfort to feel secure.', uk:'Вам потрібно більше матеріального комфорту для безпеки.'},
-       {en:'Restlessness is a sign of ambition.', uk:'Неспокій — ознака амбіцій.'}], c:0 },
-
-  { era:'modern', q:{en:'A teammate misses their share of a group deadline. Which Stoic response is most effective?', uk:'Член команди пропускає свою частину дедлайну. Яка стоїчна реакція найефективніша?'},
-    o:[{en:'Address the practical next steps calmly, communicate clearly, and avoid getting pulled into drama.', uk:'Спокійно вирішити практичні наступні кроки, чітко комунікувати і уникати втягування в драму.'},
-       {en:'Complain about them to the rest of the team.', uk:'Скаржитися на них решті команди.'},
-       {en:'Do their work yourself to ensure success.', uk:'Зробити їхню роботу самому для успіху.'},
-       {en:'Report them to management immediately.', uk:'Негайно повідомити керівництво.'}], c:0 },
-
-  { era:'modern', q:{en:'You find yourself holding a grudge for months over a past slight. What does Stoicism suggest?', uk:'Ви тримаєте образу місяцями через минулу образу. Що пропонує стоїцизм?'},
-    o:[{en:'Releasing the grudge so the past slight does not keep hurting you in the present.', uk:'Відпустити образу, щоб минула образа не продовжувала боліти в теперішньому.'},
-       {en:'Confront the person who wronged you.', uk:'Конфронтувати з людиною, яка вас образила.'},
-       {en:'Use the grudge as motivation to succeed.', uk:'Використати образу як мотивацію для успіху.'},
-       {en:'Accept that some people deserve your anger.', uk:'Прийняти, що деякі люди заслуговують на ваш гнів.'}], c:0 },
-
-  { era:'modern', q:{en:'You are starting a new chapter—moving cities, changing jobs—and feel uncertainty. How does a Stoic approach transitions?', uk:'Ви починаєте новий етап — переїзд, зміна роботи — і відчуваєте невизначеність. Як стоїк підходить до переходів?'},
-    o:[{en:'Carry your core values with you, stay curious, and accept change as a natural part of life.', uk:'Нести свої основні цінності з собою, залишатися допитливим і приймати зміни як природну частину життя.'},
-       {en:'Plan every detail to minimize uncertainty.', uk:'Планувати кожну деталь для мінімізації невизначеності.'},
-       {en:'Cling to familiar routines from your past.', uk:'Триматися за знайомі рутини з минулого.'},
-       {en:'Avoid making decisions until you feel certain.', uk:'Уникати рішень, поки не відчуєте впевненості.'}], c:0 },
-
-  { era:'modern', q:{en:'You notice you are speaking harshly to yourself after a tough day. How does Stoic self-correction work?', uk:'Ви помічаєте, що говорите з собою різко після важкого дня. Як працює стоїчне самокоригування?'},
-    o:[{en:'Correct mistakes firmly and honestly like a good coach, without cruel self-abuse.', uk:'Виправляти помилки твердо і чесно як хороший тренер, без жорстокого самобичування.'},
-       {en:'Punish yourself to ensure better performance tomorrow.', uk:'Покарати себе для кращої продуктивності завтра.'},
-       {en:'Ignore the harsh self-talk as normal.', uk:'Ігнорувати різку самокритику як нормальну.'},
-       {en:'Replace all self-criticism with positive affirmations.', uk:'Замінити всю самокритику позитивними афірмаціями.'}], c:0 },
-
-  { era:'modern', q:{en:'You are tempted to exaggerate a story to look better. What Stoic principle applies?', uk:'Ви спокушаєтесь перебільшити історію, щоб виглядати краще. Який стоїчний принцип застосувати?'},
-    o:[{en:'Speak plainly and truthfully—your character does not need embellishment.', uk:'Говорити plainly і правдиво — ваш характер не потребує прикрас.'},
-       {en:'Consider whether the exaggeration will be discovered.', uk:'Розглянути, чи буде виявлено перебільшення.'},
-       {en:'Weigh the social benefits of the embellishment.', uk:'Зважити соціальні вигоди прикраси.'},
-       {en:'Remember that everyone exaggerates sometimes.', uk:'Пам\'ятати, що всі іноді перебільшують.'}], c:0 },
-
-  { era:'modern', q:{en:'A sudden power outage interrupts your evening plans. How does a Stoic respond?', uk:'Раптове відключення електроенергії перериває ваші вечірні плани. Як стоїк реагує?'},
-    o:[{en:'Accept the interruption calmly and pivot to something useful, restful, or connected offline.', uk:'Спокійно прийняти перерву і переключитися на щось корисне, відпочинкове або офлайн-спілкування.'},
-       {en:'Complain about the utility company.', uk:'Скаржитися на комунальну компанію.'},
-       {en:'Sit in frustration until power returns.', uk:'Сидіти у фрустрації, поки не повернуть електроенергію.'},
-       {en:'Immediately go to a public place with power.', uk:'Негайно піти в громадське місце з електроенергією.'}], c:0 },
-
-  { era:'modern', q:{en:'You are helping someone who is defensive and ungrateful. How does a Stoic stay steady?', uk:'Ви допомагаєте комусь, хто обороняється і невдячний. Як стоїк залишається стійким?'},
-    o:[{en:'Do what is right and helpful because it fits your character, without demanding immediate gratitude as payment.', uk:'Робити правильне і корисне, бо це відповідає вашому характеру, не вимагаючи негайної вдячності як оплати.'},
-       {en:'Stop helping them immediately.', uk:'Негайно припинити допомагати.'},
-       {en:'Demand they acknowledge your help.', uk:'Вимагати, щоб вони визнали вашу допомогу.'},
-       {en:'Feel resentful but continue helping.', uk:'Відчувати образу, але продовжувати допомагати.'}], c:0 },
-
-  { era:'modern', q:{en:'You keep putting off important health or relationship habits until "someday." What Stoic reminder applies?', uk:'Ви постійно відкладаєте важливі звички здоров\'я чи стосунків на "колись". Яке стоїчне нагадування застосувати?'},
-    o:[{en:'Life rarely slows down on its own; meaningful habits are built through small choices today.', uk:'Життя рідко уповільнюється само по собі; значущі звички будуються через малі вибори сьогодні.'},
-       {en:'Wait for the perfect moment to start.', uk:'Чекати ідеального моменту для початку.'},
-       {en:'Set a specific date in the future to begin.', uk:'Встановити конкретну дату в майбутньому для початку.'},
-       {en:'Accept that you are too busy right now.', uk:'Прийняти, що ви зараз занадто зайняті.'}], c:0 },
-
-  { era:'modern', q:{en:'Two people hold opposing views and debate loudly. What does a Stoic approach emphasize?', uk:'Дві людини мають протилежні погляди і голосно дебатовують. Що підкреслює стоїчний підхід?'},
-    o:[{en:'Listen carefully, examine reasons and evidence calmly, and avoid turning disagreement into personal hatred.', uk:'Уважно слухати, спокійно досліджувати причини і докази, і уникати перетворення незгоди на особисту ненависть.'},
-       {en:'Choose the side with better arguments.', uk:'Обрати сторону з кращими аргументами.'},
-       {en:'Stay neutral and avoid taking any position.', uk:'Залишатися нейтральним і уникати будь-якої позиції.'},
-       {en:'Defend the view you were raised with.', uk:'Захищати погляд, з яким ви виросли.'}], c:0 },
-
-  { era:'modern', q:{en:'You feel pressured by family expectations to choose a path conflicting with your integrity. How does Stoicism guide you?', uk:'Ви відчуваєте тиск сімейних очікувань обрати шлях, що конфліктує з вашою цілісністю. Як стоїцизм спрямовує?'},
-    o:[{en:'Respect others\' perspective without surrendering your moral integrity and considered judgment.', uk:'Поважати перспективу інших, не віддаючи моральної цілісності і обдуманого судження.'},
-       {en:'Follow your family\'s wishes to maintain harmony.', uk:'Слідувати бажанням родини для підтримки гармонії.'},
-       {en:'Reject all family input entirely.', uk:'Повністю відкинути всі сімейні поради.'},
-       {en:'Compromise your values slightly to keep peace.', uk:'Трохи скомпрометувати цінності для збереження миру.'}], c:0 },
-
-  { era:'modern', q:{en:'At the end of a challenging week, what is the clearest Stoic measure of whether you lived well?', uk:'Наприкінці складного тижня, який найясніший стоїчний вимірювач того, чи добре ви жили?'},
-    o:[{en:'Whether you met your challenges with wisdom, courage, justice, and temperance—regardless of luck.', uk:'Чи зустріли ви виклики з мудрістю, мужністю, справедливістю і помірністю — незалежно від удачі.'},
-       {en:'How many tasks you completed.', uk:'Скільки завдань ви завершили.'},
-       {en:'How others perceived your performance.', uk:'Як інші сприйняли вашу продуктивність.'},
-       {en:'How much money or recognition you gained.', uk:'Скільки грошей чи визнання ви здобули.'}], c:0 }
-];
-
-/* ============================================================
-   STOICISM MASTERY QUIZ (40 knowledge-based questions)
-   Era: ancient/roman — history, physics, ethics, psychology
-   ============================================================ */
-const MASTERY_QUIZ = [
-  { era:'roman', q:{en:'Which Stoic philosopher wrote the Meditations as private reflections while campaigning on the Roman frontier?', uk:'Який стоїчний філософ написав "Роздуми" як приватні роздуми під час походів на римському кордоні?'},
-    o:[{en:'Marcus Aurelius', uk:'Марк Аврелій'},{en:'Seneca', uk:'Сенека'},{en:'Epictetus', uk:'Епіктет'},{en:'Zeno', uk:'Зенон'}], c:0 },
-
-  { era:'ancient', q:{en:'Where did Zeno of Citium deliver his lectures, giving the Stoic school its name?', uk:'Де Зенон із Кітіону читав лекції, давши стоїчній школі назву?'},
-    o:[{en:'The Painted Porch (Stoa Poikile)', uk:'Розписаний портик (Стоя Пойкіле)'},{en:'The Lyceum', uk:'Лікей'},{en:'The Academy', uk:'Академія'},{en:'The Agora', uk:'Агора'}], c:0 },
-
-  { era:'roman', q:{en:'In Epictetus\'s Enchiridion, what is the fundamental distinction made at the very beginning?', uk:'Яке фундаментальне розрізнення робиться на початку "Енхірідіону" Епіктета?'},
-    o:[{en:'Things up to us versus things not up to us (the Dichotomy of Control)', uk:'Речі в нашій владі проти речей не в нашій владі (дихотомія контролю)'},
-       {en:'Good versus evil', uk:'Добро проти зла'},{en:'Body versus soul', uk:'Тіло проти душі'},{en:'Past versus future', uk:'Минуле проти майбутнього'}], c:0 },
-
-  { era:'ancient', q:{en:'Which common external good is classified as a "preferred indifferent" in traditional Stoic ethics?', uk:'Яке звичайне зовнішнє благо класифікується як "переважне байдуже" в традиційній стоїчній етиці?'},
-    o:[{en:'Health (as well as wealth, reputation, etc.)', uk:'Здоров\'я (а також багатство, репутація тощо)'},
-       {en:'Virtue', uk:'Чеснота'},{en:'Wisdom', uk:'Мудрість'},{en:'Rationality', uk:'Раціональність'}], c:0 },
-
-  { era:'ancient', q:{en:'What are the four cardinal virtues recognized across mainstream Stoic ethics?', uk:'Які чотири основні чесноти визнані в головній стоїчній етиці?'},
-    o:[{en:'Wisdom, courage, justice, and temperance', uk:'Мудрість, мужність, справедливість і помірність'},
-       {en:'Faith, hope, love, and humility', uk:'Віра, надія, любов і смиренність'},
-       {en:'Strength, speed, intelligence, and charm', uk:'Сила, швидкість, інтелект і чарівність'},
-       {en:'Logic, physics, ethics, and rhetoric', uk:'Логіка, фізика, етика і риторика'}], c:0 },
-
-  { era:'ancient', q:{en:'In Stoic psychology, what is a "passion" (pathos)?', uk:'Що таке "пристрасть" (pathos) в стоїчній психології?'},
-    o:[{en:'An irrational or excessive impulse rooted in a false judgment', uk:'Ірраціональний або надмірний імпульс, вкорінений у хибному судженні'},
-       {en:'Any strong emotion', uk:'Будь-яка сильна емоція'},{en:'Love for wisdom', uk:'Любов до мудрості'},{en:'Physical desire', uk:'Фізичне бажання'}], c:0 },
-
-  { era:'roman', q:{en:'What does the Stoic principle of amor fati mean?', uk:'Що означає стоїчний принцип amor fati?'},
-    o:[{en:'Loving whatever fate brings', uk:'Любити все, що приносить доля'},
-       {en:'Fearing fate', uk:'Боятися долі'},{en:'Accepting fate reluctantly', uk:'Неохоче приймати долю'},{en:'Fighting against fate', uk:'Боротися проти долі'}], c:0 },
-
-  { era:'roman', q:{en:'Which Stoic exercise involves imagining potential setbacks before they occur?', uk:'Яка стоїчна вправа передбачає уявлення можливих setbacks до їх настання?'},
-    o:[{en:'Premeditatio malorum (premeditation of evils)', uk:'Premeditatio malorum (передбачення лих)'},
-       {en:'Memento mori', uk:'Memento mori'},{en:'View from above', uk:'Погляд згори'},{en:'Evening review', uk:'Вечірній огляд'}], c:0 },
-
-  { era:'ancient', q:{en:'What is the Stoic concept of oikeiosis?', uk:'Що таке стоїчне поняття oikeiosis?'},
-    o:[{en:'A natural progression from self-preservation toward care for others and the cosmos', uk:'Природний прогрес від самозбереження до турботи про інших і космос'},
-       {en:'The study of logic', uk:'Вивчення логіки'},{en:'Physical exercise', uk:'Фізична вправа'},{en:'Political organization', uk:'Політична організація'}], c:0 },
-
-  { era:'ancient', q:{en:'In Stoic physics, what is the Logos?', uk:'Що таке Логос в стоїчній фізиці?'},
-    o:[{en:'Active rational reason permeating and ordering the cosmos', uk:'Активний раціональний розум, що пронизує і впорядковує космос'},
-       {en:'A written text', uk:'Письмовий текст'},{en:'A type of argument', uk:'Тип аргументу'},{en:'A moral law', uk:'Моральний закон'}], c:0 },
-
-  { era:'ancient', q:{en:'Which figure is often called the "Second Founder" of Stoicism?', uk:'Кого часто називають "другим засновником" стоїцизму?'},
-    o:[{en:'Chrysippus', uk:'Хрисіпп'},{en:'Cleanthes', uk:'Клеанф'},{en:'Panaetius', uk:'Панетій'},{en:'Posidonius', uk:'Посідоній'}], c:0 },
-
-  { era:'roman', q:{en:'A student loses a scholarship and feels furious. How would a Stoic analyze the anger?', uk:'Студент втрачає стипендію і лютує. Як стоїк проаналізує гнів?'},
-    o:[{en:'Anger comes from the student\'s judgment that the outcome is a catastrophic evil (not from the event itself)', uk:'Гнів походить від судження студента, що результат — катастрофічне зло (а не від самої події)'},
-       {en:'The anger is justified because the loss is real', uk:'Гнів виправданий, бо втрата реальна'},
-       {en:'The student should suppress all emotion', uk:'Студент повинен придушити всі емоції'},
-       {en:'The committee made a mistake', uk:'Комітет припустився помилки'}], c:0 },
-
-  { era:'roman', q:{en:'What does the Stoic practice of memento mori encourage?', uk:'До чого закликає стоїчна практика memento mori?'},
-    o:[{en:'Live each day with clarity and urgency because life is finite', uk:'Жити кожен день з ясністю і терміновістю, бо життя скінченне'},
-       {en:'Fear death above all else', uk:'Боятися смерті понад усе'},{en:'Ignore mortality', uk:'Ігнорувати смертність'},{en:'Plan for the afterlife', uk:'Планувати загробне життя'}], c:0 },
-
-  { era:'roman', q:{en:'Which Stoic wrote On the Shortness of Life?', uk:'Який стоїк написав "Про короткість життя"?'},
-    o:[{en:'Seneca', uk:'Сенека'},{en:'Marcus Aurelius', uk:'Марк Аврелій'},{en:'Epictetus', uk:'Епіктет'},{en:'Musonius Rufus', uk:'Музоній Руф'}], c:0 },
-
-  { era:'ancient', q:{en:'In Stoicism, what is apatheia?', uk:'Що таке апатейя в стоїцизмі?'},
-    o:[{en:'Freedom from destructive passions and irrational distress', uk:'Звільнення від руйнівних пристрастей і ірраціонального страждання'},
-       {en:'Complete emotional numbness', uk:'Повне емоційне оніміння'},{en:'Indifference to everything', uk:'Байдужість до всього'},{en:'Depression', uk:'Депресія'}], c:0 },
-
-  { era:'ancient', q:{en:'What are eupatheiai ("good feelings") in Stoic psychology?', uk:'Що таке евпатейї ("гарні почуття") в стоїчній психології?'},
-    o:[{en:'Rational, healthy emotional responses aligned with virtue and reality', uk:'Раціональні, здорові емоційні реакції, узгоджені з чеснотою і реальністю'},
-       {en:'Pleasurable sensations', uk:'Приємні відчуття'},{en:'Suppressed emotions', uk:'Придушені емоції'},{en:'Irrational joys', uk:'Ірраціональні радості'}], c:0 },
-
-  { era:'roman', q:{en:'How did Epictetus describe the role of a philosopher compared to an athlete?', uk:'Як Епіктет описав роль філософа порівняно з атлетом?'},
-    o:[{en:'A philosopher trains impressions and judgments just as an athlete trains the body', uk:'Філософ тренує враження і судження так само, як атлет тренує тіло'},
-       {en:'A philosopher is weaker than an athlete', uk:'Філософ слабший за атлета'},
-       {en:'An athlete is superior to a philosopher', uk:'Атлет перевершує філософа'},
-       {en:'They have nothing in common', uk:'Вони не мають нічого спільного'}], c:0 },
-
-  { era:'ancient', q:{en:'What is captured by "living in agreement with nature"?', uk:'Що означає "жити згідно з природою"?'},
-    o:[{en:'Living rationally in harmony with human nature and cosmic order', uk:'Жити раціонально в гармонії з людською природою і космічним порядком'},
-       {en:'Living in the wilderness', uk:'Жити в дикій природі'},{en:'Following animal instincts', uk:'Слідувати тваринним інстинктам'},{en:'Rejecting civilization', uk:'Відкидати цивілізацію'}], c:0 },
-
-  { era:'ancient', q:{en:'What does the Stoic concept of "cosmopolitanism" mean?', uk:'Що означає стоїчне поняття "космополітизм"?'},
-    o:[{en:'Viewing all human beings as citizens of one shared cosmic community', uk:'Розглядати всіх людей як громадян однієї спільної космічної спільноти'},
-       {en:'Loving your home city above all', uk:'Любити своє рідне місто понад усе'},
-       {en:'Traveling the world', uk:'Подорожувати світом'},{en:'Rejecting all governments', uk:'Відкидати всі уряди'}], c:0 },
-
-  { era:'ancient', q:{en:'In Stoic epistemology, what is "assent" (synkatathesis)?', uk:'Що таке "згода" (synkatathesis) в стоїчній епістемології?'},
-    o:[{en:'The mind\'s decision to accept or reject an impression as true', uk:'Рішення розуму прийняти або відхилити враження як істинне'},
-       {en:'Agreeing with others', uk:'Згода з іншими'},{en:'Nodding in approval', uk:'Кивок схвалення'},{en:'Following authority', uk:'Слідування авторитету'}], c:0 },
-
-  { era:'roman', q:{en:'Which Stoic exercise helps step back from dramatic situations by describing them plainly?', uk:'Яка стоїчна вправа допомагає відсторонитися від драматичних ситуацій, описуючи їх plainly?'},
-    o:[{en:'Objective description (stripping away value labels)', uk:'Об\'єктивний опис (зняття ціннісних ярликів)'},
-       {en:'Premeditatio malorum', uk:'Premeditatio malorum'},{en:'Memento mori', uk:'Memento mori'},{en:'Evening review', uk:'Вечірній огляд'}], c:0 },
-
-  { era:'roman', q:{en:'Why did Marcus Aurelius advise reminding himself each morning about difficult people?', uk:'Чому Марк Аврелій радив щоранку нагадувати собі про складних людей?'},
-    o:[{en:'To anticipate annoyance and respond with patience and fairness rather than surprise', uk:'Щоб передбачити раздраження і відповісти з терпінням і справедливістю, а не здивуванням'},
-       {en:'To prepare for conflict', uk:'Готуватися до конфлікту'},{en:'To avoid those people', uk:'Уникати цих людей'},{en:'To judge them harshly', uk:'Суворо їх судити'}], c:0 },
-
-  { era:'roman', q:{en:'What does the Stoic concept of "the inner citadel" represent?', uk:'Що представляє стоїчне поняття "внутрішня цитадель"?'},
-    o:[{en:'One\'s rational judgment and moral character, invulnerable to external harm unless surrendered', uk:'Раціональне судження і моральний характер, невразливі до зовнішньої шкоди, якщо не віддані'},
-       {en:'A physical fortress', uk:'Фізична фортеця'},{en:'The mind\'s memory', uk:'Пам\'ять розуму'},{en:'Emotional walls', uk:'Емоційні стіни'}], c:0 },
-
-  { era:'ancient', q:{en:'In Stoic ethics, why is virtue "sufficient for happiness"?', uk:'Чому в стоїчній етиці чеснота "достатня для щастя"?'},
-    o:[{en:'Because living virtuously fulfills human rational nature regardless of external fortune', uk:'Бо життя чеснотою виконує людську раціональну природу незалежно від зовнішньої долі'},
-       {en:'Because virtue brings wealth', uk:'Бо чеснота приносить багатство'},
-       {en:'Because happiness requires nothing else', uk:'Бо щастя нічого більше не вимагає'},
-       {en:'Because external goods do not exist', uk:'Бо зовнішніх благ не існує'}], c:0 },
-
-  { era:'roman', q:{en:'Which ancient teacher of Epictetus emphasized practical moral habits?', uk:'Який давній учитель Епіктета наголошував на практичних моральних звичках?'},
-    o:[{en:'Musonius Rufus', uk:'Музоній Руф'},{en:'Seneca', uk:'Сенека'},{en:'Marcus Aurelius', uk:'Марк Аврелій'},{en:'Zeno', uk:'Зенон'}], c:0 },
-
-  { era:'roman', q:{en:'How did Seneca advise dealing with someone who insults you?', uk:'Як Сенека радив поводитися з тим, хто вас ображає?'},
-    o:[{en:'Recognize that most wrongdoing stems from ignorance and respond without being conquered by anger', uk:'Визнати, що більшість неправди походить від незнання, і відповісти, не будучи переможеним гнівом'},
-       {en:'Respond with equal force', uk:'Відповісти з такою ж силою'},{en:'Ignore them completely', uk:'Повністю ігнорувати їх'},{en:'Report them to authorities', uk:'Повідомити владу'}], c:0 },
-
-  { era:'ancient', q:{en:'What is an example of a "dispreferred indifferent" in Stoic ethics?', uk:'Що є прикладом "відхилюваного байдужого" в стоїчній етиці?'},
-    o:[{en:'Illness (as well as poverty, death, or bad reputation)', uk:'Хвороба (а також бідність, смерть або погана репутація)'},
-       {en:'Virtue', uk:'Чеснота'},{en:'Wisdom', uk:'Мудрість'},{en:'Justice', uk:'Справедливість'}], c:0 },
-
-  { era:'roman', q:{en:'What does the Stoic metaphor of the "view from above" help practice?', uk:'До чого допомагає стоїчна метафора "погляду згори"?'},
-    o:[{en:'Perspective and proportion by placing personal worries within a broader human and cosmic context', uk:'Перспектива і пропорція через розміщення особистих турбот у ширшому людському і космічному контексті'},
-       {en:'Astronomy', uk:'Астрономія'},{en:'Geography', uk:'Географія'},{en:'Detachment from all concerns', uk:'Відсторонення від усіх турбот'}], c:0 },
-
-  { era:'roman', q:{en:'A student studies diligently but gets ill on test day. According to Stoicism, where does excellence lie?', uk:'Студент старанно вчиться, але захворів у день тесту. Згідно зі стоїцизмом, де лежить досконалість?'},
-    o:[{en:'In their preparation, honesty, and response to the setback—not solely in the final score', uk:'У підготовці, чесності та реакції на setback — не лише в кінцевому балі'},
-       {en:'In the final test score', uk:'У кінцевому балі тесту'},{en:'In the teacher\'s judgment', uk:'У судженні вчителя'},{en:'In avoiding illness', uk:'В уникненні хвороби'}], c:0 },
-
-  { era:'ancient', q:{en:'Which three branches traditionally made up the Stoic philosophical curriculum?', uk:'Які три гілки традиційно складали стоїчну філософську програму?'},
-    o:[{en:'Logic, physics, and ethics', uk:'Логіка, фізика і етика'},
-       {en:'Math, science, and art', uk:'Математика, наука і мистецтво'},
-       {en:'Rhetoric, poetry, and history', uk:'Риторика, поезія і історія'},
-       {en:'Metaphysics, epistemology, and aesthetics', uk:'Метафізика, епістемологія і естетика'}], c:0 },
-
-  { era:'ancient', q:{en:'In the Stoic orchard metaphor, what does the "fruit" represent?', uk:'Що представляє "плід" в стоїчній метафорі саду?'},
-    o:[{en:'Ethics (with logic as the fence and physics as the fertile soil/trees)', uk:'Етика (з логікою як парканом і фізикою як родючим ґрунтом/деревами)'},
-       {en:'Logic', uk:'Логіка'},{en:'Physics', uk:'Фізика'},{en:'Rhetoric', uk:'Риторика'}], c:0 },
-
-  { era:'roman', q:{en:'What is prohairesis in Epictetus\'s philosophy?', uk:'Що таке prohairesis у філософії Епіктета?'},
-    o:[{en:'Moral choice, volition, or the faculty of deliberate judgment and self-direction', uk:'Моральний вибір, воля або здатність до обдуманого судження і самонаправлення'},
-       {en:'Physical strength', uk:'Фізична сила'},{en:'Emotional reaction', uk:'Емоційна реакція'},{en:'Social status', uk:'Соціальний статус'}], c:0 },
-
-  { era:'roman', q:{en:'What does voluntas fati or "willing what happens" mean in practical Stoicism?', uk:'Що означає voluntas fati або "бажання того, що стається" в практичному стоїцизмі?'},
-    o:[{en:'Accepting reality as it unfolds while still acting wisely and ethically within your role', uk:'Прийняття реальності такою, якою вона розгортається, продовжуючи діяти мудро і етично в своїй ролі'},
-       {en:'Giving up on all plans', uk:'Відмова від усіх планів'},{en:'Blind obedience to fate', uk:'Сліпа покірність долі'},{en:'Passive resignation', uk:'Пасивна resigned'}], c:0 },
-
-  { era:'roman', q:{en:'Which Stoic practice involves evening self-examination?', uk:'Яка стоїчна практика передбачає вечірній самоаналіз?'},
-    o:[{en:'Evening review (examining what went well, what went poorly, and how to improve)', uk:'Вечірній огляд (дослідження того, що пішло добре, що погано, і як покращити)'},
-       {en:'Morning meditation', uk:'Ранкова медитація'},{en:'Weekly reflection', uk:'Тижнева рефлексія'},{en:'Annual review', uk:'Річний огляд'}], c:0 },
-
-  { era:'ancient', q:{en:'In Stoicism, how does "courage" differ from rashness?', uk:'Чим "мужність" відрізняється від безрозсудства в стоїцизмі?'},
-    o:[{en:'Courage is guided by reason and moral duty, whereas rashness acts recklessly without sound judgment', uk:'Мужність керується розумом і моральним обов\'язком, тоді як безрозсудство діє recklessly без здорового судження'},
-       {en:'Courage is stronger', uk:'Мужність сильніша'},{en:'Rashness is braver', uk:'Безрозсудство сміливіше'},{en:'They are the same', uk:'Вони однакові'}], c:0 },
-
-  { era:'ancient', q:{en:'How does Stoic "temperance" operate in everyday life?', uk:'Як стоїчна "помірність" діє в повсякденному житті?'},
-    o:[{en:'Practicing self-restraint, balance, and moderation in desires and impulses', uk:'Практика стриманості, балансу і помірності в бажаннях і імпульсах'},
-       {en:'Denying all pleasures', uk:'Заперечення всіх задоволень'},{en:'Indulging moderately', uk:'Помірне потурання'},{en:'Following all desires', uk:'Слідувати всім бажанням'}], c:0 },
-
-  { era:'ancient', q:{en:'What does the Stoic concept of sympatheia refer to?', uk:'До чого відноситься стоїчне поняття sympatheia?'},
-    o:[{en:'The interconnectedness of all parts of the cosmos as a unified whole', uk:'Взаємопов\'язаність усіх частин космосу як єдиного цілого'},
-       {en:'Personal sympathy', uk:'Особиста симпатія'},{en:'Emotional contagion', uk:'Емоційне зараження'},{en:'Social empathy', uk:'Соціальна емпатія'}], c:0 },
-
-  { era:'ancient', q:{en:'What is the Stoic view on wealth and poverty?', uk:'Який стоїчний погляд на багатство і бідність?'},
-    o:[{en:'Wealth can be a preferred indifferent if used wisely, but neither wealth nor poverty makes a person good or bad', uk:'Багатство може бути переважним байдужим, якщо використовується мудро, але ні багатство, ні бідність не роблять людину доброю або поганою'},
-       {en:'Wealth is always evil', uk:'Багатство завжди зло'},{en:'Poverty is virtuous', uk:'Бідність чеснотна'},{en:'Both are irrelevant', uk:'Обидва не мають значення'}], c:0 },
-
-  { era:'ancient', q:{en:'Why do Stoics emphasize "the present moment"?', uk:'Чому стоїки наголошують на "теперішньому моменті"?'},
-    o:[{en:'The past is already gone, the future is uncertain, and the present is where choices and virtue happen', uk:'Минуле вже минуло, майбутнє невизначене, а теперішнє — там, де відбуваються вибори і чеснота'},
-       {en:'The future does not exist', uk:'Майбутнє не існує'},{en:'The past is irrelevant', uk:'Минуле не має значення'},{en:'Only the present is real', uk:'Тільки теперішнє реальне'}], c:0 },
-
-  { era:'roman', q:{en:'A friend repeatedly cancels plans at the last minute. How would you respond using Stoic reasoning?', uk:'Друг постійно скасовує плани в останню мить. Як відповісти, використовуючи стоїчне мислення?'},
-    o:[{en:'Accept that you cannot force another person\'s choices, communicate clearly, and adjust your plans calmly', uk:'Прийняти, що неможливо змусити іншу людину до вибору, чітко комунікувати і спокійно коригувати плани'},
-       {en:'End the friendship immediately', uk:'Негайно припинити дружбу'},{en:'Demand an explanation', uk:'Вимагати пояснення'},{en:'Stop making plans with anyone', uk:'Припинити будувати плани з ким-небудь'}], c:0 }
-];
-
-/* ============================================================
-   TRAINING PLAN — bilingual long-form content
+   TRAINING PLAN
    ============================================================ */
 const TRAINING_PLAN = {
   intro: {
@@ -951,7 +528,6 @@ const TRAINING_PLAN = {
       uk: 'Нижче ви знайдете детальний розбір того, де стоїцизм дає найвищу практичну цінність, де він має обмеження, і структурований 4-тижневий протокол тренувань, який ви можете почати сьогодні.'
     }
   },
-
   domains: {
     title: { en: 'High-Impact Domains & Specialties', uk: 'Сфери високого впливу та спеціальності' },
     subtitle: {
@@ -1000,7 +576,6 @@ const TRAINING_PLAN = {
       }
     ]
   },
-
   clarifications: {
     title: { en: 'Where Stoicism Is Less Suited', uk: 'Де стоїцизм менш застосовний' },
     subtitle: {
@@ -1046,7 +621,6 @@ const TRAINING_PLAN = {
       }
     ]
   },
-
   training: {
     title: { en: '4-Week Progressive Training Protocol', uk: '4-тижневий прогресивний протокол тренувань' },
     subtitle: {
@@ -1134,7 +708,6 @@ const TRAINING_PLAN = {
       }
     ]
   },
-
   complementary: {
     title: { en: 'Complementary Training for Stoic Blind Spots', uk: 'Доповнююче тренування для сліпих зон стоїцизму' },
     subtitle: {
@@ -1168,7 +741,6 @@ const TRAINING_PLAN = {
       }
     ]
   },
-
   sources: {
     title: { en: 'Curated Sources & Further Reading', uk: 'Відібрані джерела та подальше читання' },
     sections: [
@@ -1230,3 +802,19 @@ const TRAINING_PLAN = {
     ]
   }
 };
+
+/* ============================================================
+   QUIZ BANKS
+   ============================================================ */
+const MODERN_QUIZ = [
+  { era:'modern', q:{en:'You spend two hours doomscrolling outrage posts and feel exhausted and bitter. How would a Stoic view this?', uk:'Ви дві години гортаєте обурливі дописи і почуваєтеся виснаженим. Як би це розглянув стоїк?'},
+    o:[{en:'The headline is an external impression; your prolonged outrage is an assent you chose.', uk:'Заголовок — зовнішнє враження; ваше тривале обурення — це згода, яку ви обрали.'},
+       {en:'Social media companies control your emotions, so it is not your fault.', uk:'Соцмережі контролюють ваші емоції, тож це не ваша провина.'},
+       {en:'Your reaction proves you care deeply about justice.', uk:'Ваша реакція доводить, що ви глибоко дбаєте про справедливість.'},
+       {en:'The news is always biased, so you should ignore it completely.', uk:'Новини завжди упереджені, тому їх треба повністю ігнорувати.'}], c:0 }
+];
+
+const MASTERY_QUIZ = [
+  { era:'roman', q:{en:'Which Stoic philosopher wrote the Meditations as private reflections while campaigning on the Roman frontier?', uk:'Який стоїчний філософ написав "Роздуми" як приватні роздуми під час походів на римському кордоні?'},
+    o:[{en:'Marcus Aurelius', uk:'Марк Аврелій'},{en:'Seneca', uk:'Сенека'},{en:'Epictetus', uk:'Епіктет'},{en:'Zeno', uk:'Зенон'}], c:0 }
+];
