@@ -932,3 +932,301 @@ const MASTERY_QUIZ = [
     o:[{en:'Accept that you cannot force another person\'s choices, communicate clearly, and adjust your plans calmly', uk:'Прийняти, що неможливо змусити іншу людину до вибору, чітко комунікувати і спокійно коригувати плани'},
        {en:'End the friendship immediately', uk:'Негайно припинити дружбу'},{en:'Demand an explanation', uk:'Вимагати пояснення'},{en:'Stop making plans with anyone', uk:'Припинити будувати плани з ким-небудь'}], c:0 }
 ];
+
+/* ============================================================
+   TRAINING PLAN — bilingual long-form content
+   ============================================================ */
+const TRAINING_PLAN = {
+  intro: {
+    title: {
+      en: 'Stoicism in Practice: Comprehensive Guide & Training Plans',
+      uk: 'Стоїцизм на практиці: Повний посібник і плани тренувань'
+    },
+    p1: {
+      en: 'Stoicism is not a specialized technical skill; rather, it functions as a cognitive and ethical operating system. Historically divided into Logic (how we evaluate impressions and reason clearly), Physics (understanding cause, effect, and our place in an interconnected system), and Ethics (how we act with virtue), it yields the highest return in environments where rational self-regulation, clear judgment under pressure, and principled action matter more than controlling external outcomes.',
+      uk: 'Стоїцизм — це не спеціалізований технічний навик; скоріше, він функціонує як когнітивна та етична операційна система. Історично поділений на Логіку (як ми оцінюємо враження і мислимо ясно), Фізику (розуміння причини, наслідку та нашого місця у взаємопов\'язаній системі) і Етику (як ми діємо з чеснотою), він дає найвищий результат у середовищах, де раціональне саморегулювання, ясність судження під тиском і принципові дії важливіші за контроль зовнішніх результатів.'
+    },
+    p2: {
+      en: 'Below you will find a detailed breakdown of where Stoicism delivers the highest practical value, where it has limitations, and a structured 4-week training protocol you can start today.',
+      uk: 'Нижче ви знайдете детальний розбір того, де стоїцизм дає найвищу практичну цінність, де він має обмеження, і структурований 4-тижневий протокол тренувань, який ви можете почати сьогодні.'
+    }
+  },
+
+  domains: {
+    title: { en: 'High-Impact Domains & Specialties', uk: 'Сфери високого впливу та спеціальності' },
+    subtitle: {
+      en: 'Where Stoicism delivers the highest practical value and the philosophical mechanisms at work.',
+      uk: 'Де стоїцизм дає найвищу практичну цінність і які філософські механізми діють.'
+    },
+    headers: {
+      en: ['Domain / Specialty', 'Operational Value & Mechanism', 'Core Stoic Concepts'],
+      uk: ['Сфера / Спеціальність', 'Операційна цінність і механізм', 'Основні стоїчні концепції']
+    },
+    rows: [
+      {
+        domain: { en: 'High-Stakes Leadership & Crisis Management', uk: 'Лідерство в умовах високих ризиків та управління кризами' },
+        value: { en: 'Prevents emotional contagion during emergencies. By separating immediate duty from outcome anxiety, leaders maintain clarity when timelines slip or data is incomplete.', uk: 'Запобігає емоційному зараженню під час надзвичайних ситуацій. Відокремлюючи негайний обов\'язок від тривоги за результат, лідери зберігають ясність, коли терміни зсуваються або дані неповні.' },
+        concepts: { en: 'Dichotomy of Control; Appropriate Action (kathekon)', uk: 'Дихотомія контролю; Належна дія (kathekon)' }
+      },
+      {
+        domain: { en: 'Engineering, Operations & Technical Problem-Solving', uk: 'Інженерія, операції та технічне вирішення проблем' },
+        value: { en: 'Eliminates ego attachment to failing hypotheses or designs. Trains practitioners to observe system failures without catastrophizing, accelerating root-cause analysis.', uk: 'Усуває его-прив\'язаність до невдалих гіпотез чи дизайнів. Тренує фахівців спостерігати за збоями системи без катастрофізації, прискорюючи аналіз першопричин.' },
+        concepts: { en: 'Objective Representation; Assent (synkatathesis)', uk: 'Об\'єктивне уявлення; Згода (synkatathesis)' }
+      },
+      {
+        domain: { en: 'High-Pressure & High-Variance Professions', uk: 'Професії з високим тиском і високою дисперсією' },
+        value: { en: 'Equips surgeons, trial lawyers, traders, emergency responders, and founders to absorb asymmetric risk, variance, and sudden losses without decision fatigue or burnout.', uk: 'Озброює хірургів, судових адвокатів, трейдерів, рятувальників і засновників здатністю поглинати асиметричний ризик, дисперсію і раптові втрати без втоми від рішень чи вигорання.' },
+        concepts: { en: 'Preferred vs. Dispreferred Indifferents; Inner Citadel', uk: 'Переважні та відхилювані байдужі; Внутрішня цитадель' }
+      },
+      {
+        domain: { en: 'Teaching, Mentoring & Coaching', uk: 'Викладання, менторство та коучинг' },
+        value: { en: 'Builds enduring patience with learners\' mistakes. Shifts focus from forcing student outcomes to modeling consistent habits, clear feedback, and fairness.', uk: 'Будує стійке терпіння до помилок учнів. Зміщує фокус з примусових результатів учнів на моделювання послідовних звичок, чіткого зворотного зв\'язку та справедливості.' },
+        concepts: { en: 'Oikeiosis (expanding circles of care); Discipline of Action', uk: 'Oikeiosis (розширення кіл турботи); Дисципліна дії' }
+      },
+      {
+        domain: { en: 'Negotiation, Conflict & Difficult Conversations', uk: 'Переговори, конфлікти та складні розмови' },
+        value: { en: 'Strips away status-seeking and reactive anger. Enables active listening, firm ethical boundaries, and commitment to equitable resolutions rather than hollow ego victories.', uk: 'Знімає пошук статусу і реактивний гнів. Дозволяє активне слухання, тверді етичні межі та відданість справедливим рішенням замість порожніх его-перемог.' },
+        concepts: { en: 'Justice (dikaiosyne); Temperance (sophrosyne)', uk: 'Справедливість (dikaiosyne); Помірність (sophrosyne)' }
+      },
+      {
+        domain: { en: 'Personal Finance & Long-Term Planning', uk: 'Особисті фінанси та довгострокове планування' },
+        value: { en: 'Inoculates against lifestyle inflation, FOMO-driven speculation, and market panic by anchoring financial behavior to sufficiency and pre-planned risk thresholds.', uk: 'Щеплює проти інфляції способу життя, спекуляцій на основі FOMO та ринкової паніки, закріплюючи фінансову поведінку на достатності та заздалегідь визначених порогах ризику.' },
+        concepts: { en: 'Premeditatio Malorum; Moderation', uk: 'Premeditatio Malorum; Помірність' }
+      },
+      {
+        domain: { en: 'Creative & Deep-Focus Craft', uk: 'Творчість та глибока концентрація' },
+        value: { en: 'Protects attention in distraction-heavy environments. Detaches artistic or intellectual self-worth from algorithmic metrics, critics, or public reception.', uk: 'Захищає увагу в середовищах з великою кількістю відволікань. Відокремлює художню чи інтелектуальну самоцінність від алгоритмічних метрик, критиків чи публічного сприйняття.' },
+        concepts: { en: 'Focus on the Present (kairos); Reserve Clause (hypexairesis)', uk: 'Фокус на теперішньому (kairos); Застереження (hypexairesis)' }
+      }
+    ]
+  },
+
+  clarifications: {
+    title: { en: 'Where Stoicism Is Less Suited', uk: 'Де стоїцизм менш застосовний' },
+    subtitle: {
+      en: 'Misapplying Stoicism creates predictable blind spots. Recognizing its boundaries ensures healthy, evidence-aligned application.',
+      uk: 'Неправильне застосування стоїцизму створює передбачувані сліпі зони. Визнання його меж забезпечує здорове, доказове застосування.'
+    },
+    items: [
+      {
+        letter: 'A',
+        title: { en: 'Clinical Mental Health & Trauma Recovery', uk: 'Клінічне психічне здоров\'я та відновлення після травми' },
+        limitation: {
+          en: 'Stoic cognitive reframing directly inspired modern CBT and REBT. However, self-directed Stoic philosophy is not a substitute for licensed clinical diagnosis, trauma-informed therapy, or medical treatment for major depressive disorder, PTSD, OCD, or severe anxiety disorders.',
+          uk: 'Стоїчне когнітивне переформулювання безпосередньо надихнуло сучасну КПТ та РЕТ. Проте самостійна стоїчна філософія не є заміною ліцензованій клінічній діагностиці, травмо-інформованій терапії чи медичному лікуванню великого депресивного розладу, ПТСР, ОКР чи тяжких тривожних розладів.'
+        },
+        risk: {
+          en: 'Using Stoic self-reliance to avoid professional care or shame oneself for experiencing involuntary neurobiological distress.',
+          uk: 'Використання стоїчної самодостатності для уникнення професійної допомоги або сорому за переживання мимовільного нейробіологічного стресу.'
+        }
+      },
+      {
+        letter: 'B',
+        title: { en: 'Domain-Specific Technical & Quantitative Mastery', uk: 'Спеціалізоване технічне та кількісне майстерність' },
+        limitation: {
+          en: 'Stoicism governs meta-cognition (how you manage your mind while working), not domain expertise. Staying calm during a surgical complication, software outage, or legal cross-examination is useless without deep technical competence.',
+          uk: 'Стоїцизм керує мета-когніцією (як ви керуєте розумом під час роботи), а не предметною експертизою. Зберігати спокій під час хірургічного ускладнення, збою програмного забезпечення чи юридичного перехресного допиту марно без глибокої технічної компетентності.'
+        },
+        risk: {
+          en: 'Confusing philosophical equanimity with preparedness.',
+          uk: 'Плутати філософську рівновагу з підготовленістю.'
+        }
+      },
+      {
+        letter: 'C',
+        title: { en: 'Relational Intimacy, Grief, and Spontaneous Art', uk: 'Реляційна близькість, горе та спонтанне мистецтво' },
+        limitation: {
+          en: 'Ancient Stoics distinguished between destructive passions (pathē, irrational impulses like rage or panic) and healthy rational feelings (eupatheiai, such as joy, caution, and goodwill). However, modern practitioners frequently misinterpret apatheia as cold emotional suppression.',
+          uk: 'Давні стоїки розрізняли руйнівні пристрасті (pathē, ірраціональні імпульси, як гнів чи паніка) і здорові раціональні почуття (eupatheiai, як радість, обачність і доброзичливість). Проте сучасні практики часто неправильно тлумачать апатейю як холодне емоційне придушення.'
+        },
+        risk: {
+          en: 'Becoming overly analytical, distant, or rigid when a partner needs emotional validation, when grieving a profound loss, or when creative work requires uninhibited play and spontaneity.',
+          uk: 'Ставати надто аналітичним, відстороненим чи жорстким, коли партнер потребує емоційної валідації, під час глибокого горя, чи коли творча робота вимагає вільної гри та спонтанності.'
+        }
+      }
+    ]
+  },
+
+  training: {
+    title: { en: '4-Week Progressive Training Protocol', uk: '4-тижневий прогресивний протокол тренувань' },
+    subtitle: {
+      en: 'Built for professionals in leadership, engineering, finance, medicine, law, and high-output creative fields.',
+      uk: 'Створений для професіоналів у лідерстві, інженерії, фінансах, медицині, праві та високопродуктивних творчих сферах.'
+    },
+    daily: {
+      title: { en: 'Daily Core Practices (15 Minutes Total)', uk: 'Щоденні базові практики (15 хвилин загалом)' },
+      items: [
+        {
+          title: { en: 'Morning Premeditatio & Reserve Clause (5 mins)', uk: 'Ранкова Premeditatio та застереження (5 хв)' },
+          text: {
+            en: 'Review your calendar and identify the highest-friction task or interaction. Apply the Reserve Clause: "I will prepare thoroughly and execute X to the best of my ability, fate permitting." Explicitly list what lies inside your control (preparation, tone, integrity) versus outside (client decisions, market swings, system bugs).',
+            uk: 'Перегляньте календар і визначте завдання чи взаємодію з найбільшим тертям. Застосуйте застереження: "Я ретельно підготуюся і виконаю X найкращим чином, якщо доля дозволить." Чітко випишіть, що в вашій владі (підготовка, тон, цілісність), а що ні (рішення клієнтів, ринкові коливання, баги системи).'
+          }
+        },
+        {
+          title: { en: 'The Assent Pause & Physical Definition (In the moment — 30 seconds)', uk: 'Пауза згоди та фізичне визначення (В моменті — 30 секунд)' },
+          text: {
+            en: 'When triggered by bad news, criticism, or a sudden failure, halt action for one full breath before responding. Practice Objective Description: strip away loaded adjectives ("disastrous," "unfair," "ruined") and describe the event in plain, literal terms.',
+            uk: 'Коли спровоковані поганими новинами, критикою чи раптовим провалом, зупиніть дію на один повний вдих перед відповіддю. Практикуйте Об\'єктивний Опис: зніміть навантажені прикметники ("катастрофічний", "несправедливий", "зруйнований") і опишіть подію простими, буквальними термінами.'
+          }
+        },
+        {
+          title: { en: 'Evening Philosophical Audit (5–10 mins)', uk: 'Вечірній філософський аудит (5–10 хв)' },
+          text: {
+            en: 'Following Seneca\'s nightly routine, journal briefly on three prompts without self-flagellation: Where did I act with wisdom, courage, justice, or restraint today? Where did I give assent to an unhelpful impression or react impulsively? What concrete adjustment will I make tomorrow?',
+            uk: 'Дотримуючись вечірньої рутини Сенеки, коротко запишіть у щоденник три пункти без самобичування: Де я діяв з мудрістю, мужністю, справедливістю чи стриманістю сьогодні? Де я дав згоду непотрібному враженню чи реагував імпульсивно? Яке конкретне коригування я зроблю завтра?'
+          }
+        }
+      ]
+    },
+    weeks: [
+      {
+        num: 1,
+        title: { en: 'Dichotomy of Control & Attention Hygiene', uk: 'Дихотомія контролю та гігієна уваги' },
+        target: { en: 'Operations, Engineering, Executive Leadership, Finance', uk: 'Операції, Інженерія, Виконавче лідерство, Фінанси' },
+        objective: {
+          en: 'Eliminate wasted cognitive energy on uncontrollable variables.',
+          uk: 'Усунути марнування когнітивної енергії на неконтрольовані змінні.'
+        },
+        drill: {
+          en: 'Audit your active task list and inbox each morning. Categorize every item into Direct Control, Influence, or No Control. Drop or archive "No Control" items immediately. Execute two 60-minute deep-work blocks daily with all digital notifications disabled.',
+          uk: 'Щоранку перевіряйте активний список завдань і пошту. Класифікуйте кожен пункт як Прямий контроль, Вплив, чи Без контролю. Негайно відкиньте або архівуйте пункти "Без контролю". Виконуйте два 60-хвилинні блоки глибокої роботи щодня з вимкненими цифровими сповіщеннями.'
+        }
+      },
+      {
+        num: 2,
+        title: { en: 'Structured Premeditatio Malorum & Pre-Mortems', uk: 'Структурована Premeditatio Malorum та передсмертний аналіз' },
+        target: { en: 'Crisis Management, Risk/Finance, Software Architecture, Medicine', uk: 'Управління кризами, Ризик/Фінанси, Архітектура ПЗ, Медицина' },
+        objective: {
+          en: 'Convert diffuse anxiety into concrete contingency planning.',
+          uk: 'Перетворити дифузну тривогу на конкретне планування непередбачених ситуацій.'
+        },
+        drill: {
+          en: 'Run a 15-minute written pre-mortem on your highest-stakes project. Assume the project has failed six months from now. Identify the three most likely causes, design a concrete mitigation protocol for each today, and then deliberately release worry about the rest.',
+          uk: 'Проведіть 15-хвилинний письмовий передсмертний аналіз вашого найризикованішого проєкту. Припустіть, що проєкт провалився через шість місяців. Визначте три найімовірніші причини, розробіть конкретний протокол пом\'якшення для кожної сьогодні, а потім свідомо відпустіть турботу про решту.'
+        }
+      },
+      {
+        num: 3,
+        title: { en: 'Detachment from Outcomes & External Validation', uk: 'Відокремлення від результатів та зовнішнього визнання' },
+        target: { en: 'Entrepreneurship, Law, Sales, Creative & Academic Craft', uk: 'Підприємництво, Право, Продажі, Творчість та академічна робота' },
+        objective: {
+          en: 'Anchor self-worth to process integrity rather than external verdicts.',
+          uk: 'Закріпити самоцінність на цілісності процесу, а не на зовнішніх вердиктах.'
+        },
+        drill: {
+          en: 'Before submitting work, pitching, or publishing, write down your Internal Standard of Excellence (e.g., clarity, honesty, rigor). Once delivered, treat the external outcome (acceptance, critique, metrics) strictly as neutral data for future iteration rather than a verdict on your character.',
+          uk: 'Перед поданням роботи, пітчингом чи публікацією випишіть свій Внутрішній Стандарт Досконалості (напр., ясність, чесність, строгість). Після доставки сприймайте зовнішній результат (прийняття, критику, метрики) строго як нейтральні дані для майбутньої ітерації, а не як вердикт вашому характеру.'
+        }
+      },
+      {
+        num: 4,
+        title: { en: 'Oikeiosis & Non-Reactive Conflict Resolution', uk: 'Oikeiosis та нереактивне вирішення конфліктів' },
+        target: { en: 'Negotiation, Management, Teaching, Coaching', uk: 'Переговори, Менеджмент, Викладання, Коучинг' },
+        objective: {
+          en: 'Replace adversarial ego-defense with fairness and clear communication.',
+          uk: 'Замінити ворожу его-оборону справедливістю та чіткою комунікацією.'
+        },
+        drill: {
+          en: 'In every tense meeting or disagreement this week, restate the other person\'s core concern accurately before presenting your own argument. Separate the person\'s behavior (often driven by stress, incentives, or blind spots) from your own calm, principled response.',
+          uk: 'На кожній напруженій зустрічі чи незгоді цього тижня точно переформулюйте основне занепокоєння іншої людини перед тим, як представити власний аргумент. Відокремте поведінку людини (часто керовану стресом, стимулами чи сліпими зонами) від вашої власної спокійної, принципової реакції.'
+        }
+      }
+    ]
+  },
+
+  complementary: {
+    title: { en: 'Complementary Training for Stoic Blind Spots', uk: 'Доповнююче тренування для сліпих зон стоїцизму' },
+    subtitle: {
+      en: 'To build a complete, balanced toolkit, pair Stoic practices with these evidence-based complements.',
+      uk: 'Для побудови повного, збалансованого набору інструментів поєднуйте стоїчні практики з цими доказовими доповненнями.'
+    },
+    headers: {
+      en: ['Domain / Blind Spot', 'Complementary Discipline', 'Actionable Training Protocol'],
+      uk: ['Сфера / Сліпа зона', 'Доповнююча дисципліна', 'Дієвий протокол тренувань']
+    },
+    rows: [
+      {
+        domain: { en: 'Clinical Mental Health & Trauma', uk: 'Клінічне психічне здоров\'я та травма' },
+        discipline: { en: 'Evidence-Based Psychotherapy & Somatic Grounding', uk: 'Доказова психотерапія та соматичне заземлення' },
+        protocol: { en: 'Practice daily interoceptive body scans (noticing physical tension, heart rate, or fatigue without immediately intellectualizing them). Partner with a licensed therapist for persistent anxiety, depression, or trauma.', uk: 'Практикуйте щоденні інтероцептивні сканування тіла (помічаючи фізичну напругу, серцевий ритм чи втому без негайної інтелектуалізації). Співпрацюйте з ліцензованим терапевтом при стійкій тривозі, депресії чи травмі.' }
+      },
+      {
+        domain: { en: 'Emotional Intimacy & Interpersonal Care', uk: 'Емоційна близькість та міжособистісна турбота' },
+        discipline: { en: 'Nonviolent Communication (NVC) & Active Empathy', uk: 'Ненасильницька комунікація (NVC) та активна емпатія' },
+        protocol: { en: 'During personal conversations, suspend problem-solving and Stoic reframing. Practice Reflective Listening: validate the other person\'s emotions first before offering perspective.', uk: 'Під час особистих розмов призупиніть вирішення проблем і стоїчне переформулювання. Практикуйте Рефлексивне Слухання: спочатку валідуйте емоції іншої людини, перш ніж пропонувати перспективу.' }
+      },
+      {
+        domain: { en: 'Spontaneous Artistic & Creative Flow', uk: 'Спонтанний художній та творчий потік' },
+        discipline: { en: 'Improvisation, Divergent Play & Flow Training', uk: 'Імпровізація, дивергентна гра та тренування потоку' },
+        protocol: { en: 'Schedule 30-minute "zero-judgment creation" blocks (freewriting, sketching, musical improv, rapid prototyping) where Stoic self-monitoring is deliberately turned off until the editing phase.', uk: 'Заплануйте 30-хвилинні блоки "творчості без судження" (вільне письмо, малювання, музична імпровізація, швидке прототипування), де стоїчний самоконтроль свідомо вимкнено до фази редагування.' }
+      },
+      {
+        domain: { en: 'Deep Technical & Scientific Mastery', uk: 'Глибока технічна та наукова майстерність' },
+        discipline: { en: 'Deliberate Practice & Empirical Feedback Loops', uk: 'Навмисна практика та емпіричні цикли зворотного зв\'язку' },
+        protocol: { en: 'Pair Stoic patience with structured skill acquisition: isolate weak sub-skills, run controlled experiments, measure objective error rates, and seek rigorous peer review from domain experts.', uk: 'Поєднуйте стоїчне терпіння зі структурованим набуттям навичок: ізолюйте слабкі піднавички, проводьте контрольовані експерименти, вимірюйте об\'єктивні рівні помилок і шукайте сувору рецензію від експертів предметної області.' }
+      }
+    ]
+  },
+
+  sources: {
+    title: { en: 'Curated Sources & Further Reading', uk: 'Відібрані джерела та подальше читання' },
+    sections: [
+      {
+        title: { en: 'Primary Ancient Texts (Free Online Access)', uk: 'Первинні давні тексти (безкоштовний онлайн-доступ)' },
+        items: [
+          {
+            title: { en: 'Epictetus — Enchiridion & Discourses', uk: 'Епіктет — Енхірідіон та Бесіди' },
+            desc: { en: 'Essential reading on the Dichotomy of Control, prohairesis (moral choice), and training impressions.', uk: 'Обов\'язкове читання про дихотомію контролю, prohairesis (моральний вибір) та тренування вражень.' },
+            link: 'http://classics.mit.edu/Epictetus/epicench.html'
+          },
+          {
+            title: { en: 'Marcus Aurelius — Meditations', uk: 'Марк Аврелій — Роздуми' },
+            desc: { en: 'Private field notes on leadership, duty, perspective, and working with difficult people.', uk: 'Приватні польові нотатки про лідерство, обов\'язок, перспективу та роботу зі складними людьми.' },
+            link: 'http://classics.mit.edu/Antoninus/meditations.html'
+          },
+          {
+            title: { en: 'Seneca — Moral Letters & On the Shortness of Life', uk: 'Сенека — Моральні листи та Про короткість життя' },
+            desc: { en: 'Practical essays on time management, anger, wealth, friendship, and adversity.', uk: 'Практичні есе про управління часом, гнів, багатство, дружбу та негаразди.' },
+            link: 'https://en.wikisource.org/wiki/Moral_letters_to_Lucilius'
+          }
+        ]
+      },
+      {
+        title: { en: 'Academic Overviews & Reference Guides', uk: 'Академічні огляди та довідкові посібники' },
+        items: [
+          {
+            title: { en: 'Stanford Encyclopedia of Philosophy — Stoicism', uk: 'Стенфордська енциклопедія філософії — Стоїцизм' },
+            desc: { en: 'Peer-reviewed, comprehensive academic breakdown of Stoic logic, physics, ethics, and psychology.', uk: 'Рецензований, всебічний академічний розбір стоїчної логіки, фізики, етики та психології.' },
+            link: 'https://plato.stanford.edu/entries/stoicism/'
+          },
+          {
+            title: { en: 'Internet Encyclopedia of Philosophy — Stoicism & Stoic Ethics', uk: 'Інтернет-енциклопедія філософії — Стоїцизм та стоїчна етика' },
+            desc: { en: 'Accessible scholarly introductions to Stoic virtue theory, emotions (pathē vs. eupatheiai), and moral progress.', uk: 'Доступні наукові вступи до стоїчної теорії чесноти, емоцій (pathē проти eupatheiai) та морального прогресу.' },
+            link: 'https://iep.utm.edu/stoicism/'
+          }
+        ]
+      },
+      {
+        title: { en: 'Modern Psychology, Evidence & Practice', uk: 'Сучасна психологія, докази та практика' },
+        items: [
+          {
+            title: { en: 'Modern Stoicism Organization', uk: 'Організація Modern Stoicism' },
+            desc: { en: 'Academic and clinical research consortium behind Stoic Week and Stoic Mindfulness and Resilience Training (SMRT), publishing annual empirical data on Stoic practice and wellbeing.', uk: 'Академічний та клінічний дослідницький консорціум за Stoic Week та SMRT, що публікує річні емпіричні дані про стоїчну практику та благополуччя.' },
+            link: 'https://modernstoicism.com/'
+          },
+          {
+            title: { en: 'Donald Robertson — Stoic Philosophy as CBT', uk: 'Дональд Робертсон — Стоїчна філософія як КПТ' },
+            desc: { en: 'Detailed exploration of how ancient Stoic exercises map onto modern CBT/REBT, along with clinical boundaries.', uk: 'Детальне дослідження того, як давні стоїчні вправи відображаються на сучасній КПТ/РЕТ, разом з клінічними межами.' },
+            link: 'https://donaldrobertson.name/2019/09/16/stoic-philosophy-as-a-cognitive-behavioral-therapy-2/'
+          },
+          {
+            title: { en: 'Massimo Pigliucci — Stoicism Resources & Modern Practice', uk: 'Массімо Пільюччі — Ресурси стоїцизму та сучасна практика' },
+            desc: { en: 'Philosophical guides bridging classical Stoic ethics with contemporary science and daily civic life.', uk: 'Філософські посібники, що з\'єднують класичну стоїчну етику з сучасною наукою та щоденним громадянським життям.' },
+            link: 'https://massimopigliucci.net/stoicism/'
+          }
+        ]
+      }
+    ]
+  }
+};

@@ -1431,3 +1431,379 @@ img {
 
     .chart-label { font-size: 0.65rem; }
 }
+
+/* ============================================================
+   TRAINING PLAN PAGE
+   ============================================================ */
+.training-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.tp-intro {
+    background: var(--color-white);
+    padding: 40px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 40px;
+    border-left: 5px solid var(--color-primary);
+}
+
+.tp-intro h1 {
+    font-family: var(--font-heading);
+    font-size: 2.2rem;
+    color: var(--color-primary-dark);
+    margin-bottom: 20px;
+}
+
+.tp-intro p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: var(--color-text);
+    margin-bottom: 16px;
+}
+
+.tp-intro p:last-child {
+    margin-bottom: 0;
+}
+
+.tp-section {
+    margin-bottom: 48px;
+}
+
+.tp-section > h2 {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    color: var(--color-primary-dark);
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--color-border);
+}
+
+.tp-subtitle {
+    font-size: 1rem;
+    color: var(--color-text-light);
+    margin-bottom: 24px;
+    font-style: italic;
+}
+
+/* --- Tables --- */
+.tp-table-wrapper {
+    overflow-x: auto;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+}
+
+.tp-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--color-white);
+    font-size: 0.92rem;
+}
+
+.tp-table th {
+    background: var(--color-primary);
+    color: var(--color-white);
+    padding: 14px 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.tp-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--color-border);
+    vertical-align: top;
+    line-height: 1.6;
+}
+
+.tp-table tr:last-child td {
+    border-bottom: none;
+}
+
+.tp-table tr:nth-child(even) {
+    background: var(--color-bg-light);
+}
+
+.tp-domain {
+    min-width: 180px;
+}
+
+.tp-concepts {
+    min-width: 160px;
+    color: var(--color-primary);
+    font-weight: 500;
+    font-style: italic;
+}
+
+/* --- Clarification Cards --- */
+.tp-clarifications {
+    display: grid;
+    gap: 20px;
+}
+
+.tp-clarification-card {
+    background: var(--color-white);
+    padding: 28px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    border-left: 4px solid #FF9800;
+    position: relative;
+}
+
+.tp-letter {
+    position: absolute;
+    top: -14px;
+    left: 20px;
+    background: #FF9800;
+    color: var(--color-white);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.tp-clarification-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    color: var(--color-primary-dark);
+    margin-bottom: 16px;
+    margin-top: 8px;
+}
+
+.tp-clar-block {
+    margin-bottom: 12px;
+}
+
+.tp-clar-block strong {
+    display: block;
+    color: var(--color-accent);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+}
+
+.tp-clar-block p {
+    font-size: 0.95rem;
+    color: var(--color-text);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* --- Daily Practices --- */
+.tp-daily {
+    background: var(--color-bg-light);
+    padding: 28px;
+    border-radius: var(--radius);
+    margin-bottom: 32px;
+    border: 1px solid var(--color-border);
+}
+
+.tp-daily h3 {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    color: var(--color-primary-dark);
+    margin-bottom: 20px;
+}
+
+.tp-daily-items {
+    display: grid;
+    gap: 16px;
+}
+
+.tp-daily-item {
+    display: flex;
+    gap: 16px;
+    background: var(--color-white);
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+}
+
+.tp-daily-num {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    background: var(--color-primary);
+    color: var(--color-white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.tp-daily-item h4 {
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    color: var(--color-primary-dark);
+    margin-bottom: 8px;
+}
+
+.tp-daily-item p {
+    font-size: 0.95rem;
+    color: var(--color-text);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* --- Week Cards --- */
+.tp-weeks {
+    display: grid;
+    gap: 20px;
+}
+
+.tp-week-card {
+    background: var(--color-white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+    border-top: 4px solid var(--color-primary);
+}
+
+.tp-week-header {
+    background: var(--color-primary);
+    color: var(--color-white);
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.tp-week-num {
+    background: var(--color-white);
+    color: var(--color-primary);
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.tp-week-header h3 {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    margin: 0;
+}
+
+.tp-week-body {
+    padding: 24px;
+}
+
+.tp-week-row {
+    margin-bottom: 14px;
+    line-height: 1.6;
+}
+
+.tp-week-row:last-child {
+    margin-bottom: 0;
+}
+
+.tp-week-row strong {
+    display: block;
+    color: var(--color-accent);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+}
+
+.tp-week-row span {
+    font-size: 0.95rem;
+    color: var(--color-text);
+}
+
+/* --- Sources --- */
+.tp-sources {
+    background: var(--color-bg-light);
+    padding: 32px;
+    border-radius: var(--radius);
+    border: 1px solid var(--color-border);
+}
+
+.tp-sources > h2 {
+    border-bottom-color: var(--color-primary);
+}
+
+.tp-source-group {
+    margin-bottom: 28px;
+}
+
+.tp-source-group:last-child {
+    margin-bottom: 0;
+}
+
+.tp-source-group h3 {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    color: var(--color-primary-dark);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px dashed var(--color-border);
+}
+
+.tp-source-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tp-source-list li {
+    margin-bottom: 16px;
+    padding-left: 16px;
+    border-left: 3px solid var(--color-primary-light);
+}
+
+.tp-source-list a {
+    color: var(--color-primary);
+    font-size: 1rem;
+    transition: color var(--transition);
+}
+
+.tp-source-list a:hover {
+    color: var(--color-primary-dark);
+    text-decoration: underline;
+}
+
+.tp-source-list p {
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+    margin: 4px 0 0;
+    line-height: 1.5;
+}
+
+/* --- Mobile --- */
+@media (max-width: 768px) {
+    .tp-intro {
+        padding: 24px;
+    }
+    .tp-intro h1 {
+        font-size: 1.6rem;
+    }
+    .tp-section > h2 {
+        font-size: 1.4rem;
+    }
+    .tp-daily-item {
+        flex-direction: column;
+    }
+    .tp-week-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    .tp-table th,
+    .tp-table td {
+        padding: 10px 12px;
+        font-size: 0.85rem;
+    }
+}

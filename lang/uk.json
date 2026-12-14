@@ -73,5 +73,8 @@
   "col_correct_answer": "Правильна відповідь",
   "retry_quiz": "Повторити тест",
   "chart_correct": "Правильно",
-  "chart_wrong": "Неправильно"
+  "chart_wrong": "Неправильно",
+    "nav_training": "Тренування",
+  "training_page_title": "План тренувань стоїка",
+  "training_page_subtitle": "Структурований 4-тижневий протокол для побудови стоїчного мислення"
 }

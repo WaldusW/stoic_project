@@ -73,5 +73,8 @@
   "col_correct_answer": "Correct Answer",
   "retry_quiz": "Retry Quiz",
   "chart_correct": "Correct",
-  "chart_wrong": "Wrong"
+  "chart_wrong": "Wrong",
+    "nav_training": "Training",
+  "training_page_title": "Stoic Training Plan",
+  "training_page_subtitle": "A structured 4-week protocol to build Stoic thinking"
 }
