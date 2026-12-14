@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="thinkers_page_title">Stoic Thinkers</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="site-logo">
+                <span class="logo-icon">🏛️</span>
+                <span class="logo-text">StoicismStudy.org</span>
+            </a>
+            <div class="header-center"><div class="logo-emblem">🌿</div></div>
+            <div class="header-actions">
+                <button class="search-btn" aria-label="Search">🔍</button>
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="en">🇬🇧 EN</button>
+                    <span class="lang-divider">|</span>
+                    <button class="lang-btn" data-lang="uk">🇺🇦 UA</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN NAV -->
+    <nav class="main-nav">
+        <div class="nav-inner">
+            <a href="timeline.html" class="nav-link" data-i18n="nav_timeline">Timeline</a>
+            <a href="thinkers.html" class="nav-link active" data-i18n="nav_thinkers">Thinkers</a>
+            <a href="concepts.html" class="nav-link" data-i18n="nav_concepts">Concepts</a>
+            <a href="texts.html" class="nav-link" data-i18n="nav_texts">Texts</a>
+            <a href="quotes.html" class="nav-link" data-i18n="nav_quotes">Quotes</a>
+            <a href="exercises.html" class="nav-link" data-i18n="nav_exercises">Exercises</a>
+            <a href="tests.html" class="nav-link" data-i18n="nav_tests">Tests</a>
+        </div>
+    </nav>
+
+    <!-- SUB NAV (Era Filter) -->
+    <nav class="sub-nav">
+        <div class="nav-inner">
+            <a href="#" class="sub-link active" data-era="all" data-i18n="era_all">All</a>
+            <a href="#" class="sub-link" data-era="ancient" data-i18n="era_ancient">Ancient</a>
+            <a href="#" class="sub-link" data-era="roman" data-i18n="era_roman">Roman</a>
+            <a href="#" class="sub-link" data-era="modern" data-i18n="era_modern">Modern</a>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-i18n="thinkers_page_title">Stoic Thinkers</h1>
+            <p data-i18n="thinkers_page_subtitle">The great minds who shaped Stoic philosophy</p>
+        </div>
+    </section>
+
+    <!-- CONTENT AREA (Rendered by JS) -->
+    <section class="page-content">
+        <div class="container">
+            <div id="content" data-type="thinkers"></div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>© 2026 StoicismStudy.org — <span data-i18n="footer_rights">All rights reserved</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="js/i18n.js"></script>
+    <script src="js/content.js"></script>
+    <script src="js/render.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

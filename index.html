@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="site_title">Stoicism Study Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="site-logo">
+                <span class="logo-icon">🏛️</span>
+                <span class="logo-text">StoicismStudy.org</span>
+            </a>
+            <div class="header-center">
+                <div class="logo-emblem">🌿</div>
+            </div>
+            <div class="header-actions">
+                <button class="search-btn" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+                    </svg>
+                </button>
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="en">🇬🇧 EN</button>
+                    <span class="lang-divider">|</span>
+                    <button class="lang-btn" data-lang="uk">🇺🇦 UA</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN NAVIGATION -->
+    <nav class="main-nav">
+        <div class="nav-inner">
+            <a href="timeline.html" class="nav-link" data-i18n="nav_timeline">Timeline</a>
+            <a href="thinkers.html" class="nav-link" data-i18n="nav_thinkers">Thinkers</a>
+            <a href="concepts.html" class="nav-link" data-i18n="nav_concepts">Concepts</a>
+            <a href="texts.html" class="nav-link" data-i18n="nav_texts">Texts</a>
+            <a href="quotes.html" class="nav-link" data-i18n="nav_quotes">Quotes</a>
+            <a href="exercises.html" class="nav-link" data-i18n="nav_exercises">Exercises</a>
+            <a href="tests.html" class="nav-link" data-i18n="nav_tests">Tests</a>
+        </div>
+    </nav>
+
+    <!-- SUB NAVIGATION (Era Filter) -->
+    <nav class="sub-nav">
+        <div class="nav-inner">
+            <a href="#" class="sub-link active" data-era="all" data-i18n="era_all">All</a>
+            <a href="#" class="sub-link" data-era="ancient" data-i18n="era_ancient">Ancient</a>
+            <a href="#" class="sub-link" data-era="roman" data-i18n="era_roman">Roman</a>
+            <a href="#" class="sub-link" data-era="modern" data-i18n="era_modern">Modern</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-overlay">
+            <h1 class="hero-title" data-i18n="hero_title">The Path of Stoicism</h1>
+            <p class="hero-subtitle" data-i18n="hero_subtitle">Study. Reflect. Apply. Master yourself.</p>
+            <a href="concepts.html" class="hero-cta" data-i18n="hero_cta">Start Learning</a>
+        </div>
+    </section>
+
+    <!-- CATEGORY CARDS -->
+    <section class="categories-section">
+        <div class="container">
+            <div class="cards-grid">
+
+                <!-- Card 1: Thinkers -->
+                <a href="thinkers.html" class="category-card">
+                    <div class="card-image" style="background: linear-gradient(135deg, rgba(61,85,84,.15), rgba(139,111,71,.75)), linear-gradient(135deg,#7A9E9C,#3D5554);">
+                        <div class="card-overlay">
+                            <h2 class="card-title" data-i18n="card_thinkers">THINKERS</h2>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Card 2: Concepts -->
+                <a href="concepts.html" class="category-card">
+                    <div class="card-image" style="background: linear-gradient(135deg, rgba(61,85,84,.15), rgba(139,111,71,.75)), linear-gradient(135deg,#3D5554,#8B6F47);">
+                        <div class="card-overlay">
+                            <h2 class="card-title" data-i18n="card_concepts">CONCEPTS</h2>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Card 3: Quotes -->
+                <a href="quotes.html" class="category-card">
+                    <div class="card-image" style="background: linear-gradient(135deg, rgba(61,85,84,.15), rgba(139,111,71,.75)), linear-gradient(135deg,#8B6F47,#5B7B7A);">
+                        <div class="card-overlay">
+                            <h2 class="card-title" data-i18n="card_quotes">QUOTES</h2>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Card 4: Tests -->
+                <a href="tests.html" class="category-card">
+                    <div class="card-image" style="background: linear-gradient(135deg, rgba(61,85,84,.15), rgba(139,111,71,.75)), linear-gradient(135deg,#5B7B7A,#7A9E9C);">
+                        <div class="card-overlay">
+                            <h2 class="card-title" data-i18n="card_tests">TESTS</h2>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- QUOTE OF THE DAY -->
+    <section class="daily-quote">
+        <div class="container">
+            <div class="quote-box">
+                <span class="quote-mark">"</span>
+                <p class="quote-text" data-i18n="daily_quote">You have power over your mind — not outside events. Realize this, and you will find strength.</p>
+                <cite class="quote-author" data-i18n="daily_quote_author">— Marcus Aurelius</cite>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 data-i18n="footer_about_title">About</h3>
+                    <p data-i18n="footer_about_text">An educational resource for students studying Stoic philosophy. Prepare for exams, deepen your understanding, and apply ancient wisdom to modern life.</p>
+                </div>
+                <div class="footer-col">
+                    <h3 data-i18n="footer_links_title">Quick Links</h3>
+                    <ul>
+                        <li><a href="timeline.html" data-i18n="nav_timeline">Timeline</a></li>
+                        <li><a href="thinkers.html" data-i18n="nav_thinkers">Thinkers</a></li>
+                        <li><a href="concepts.html" data-i18n="nav_concepts">Concepts</a></li>
+                        <li><a href="texts.html" data-i18n="nav_texts">Texts</a></li>
+                        <li><a href="quotes.html" data-i18n="nav_quotes">Quotes</a></li>
+                        <li><a href="exercises.html" data-i18n="nav_exercises">Exercises</a></li>
+                        <li><a href="tests.html" data-i18n="nav_tests">Tests</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 data-i18n="footer_lang_title">Language</h3>
+                    <div class="footer-lang">
+                        <button class="lang-btn-footer" data-lang="en">English</button>
+                        <button class="lang-btn-footer" data-lang="uk">Українська</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 StoicismStudy.org — <span data-i18n="footer_rights">All rights reserved</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
