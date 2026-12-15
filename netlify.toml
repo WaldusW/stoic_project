@@ -2,7 +2,30 @@
   publish = "."
   command = "echo 'Static site — no build step needed'"
 
-# Disable caching for JS, CSS, JSON so updates show immediately
+# ============================================================
+# SECURITY HEADERS (applied to ALL pages)
+# ============================================================
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # Prevent MIME-type sniffing
+    X-Content-Type-Options = "nosniff"
+
+    # Prevent clickjacking (site can't be embedded in iframes)
+    X-Frame-Options = "DENY"
+
+    # Control referrer info sent to other sites
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+    # Disable unused browser features
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"
+
+    # Content Security Policy — tailored for your site
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self';"
+
+# ============================================================
+# CACHE CONTROL
+# ============================================================
 [[headers]]
   for = "/js/*"
   [headers.values]
@@ -20,13 +43,11 @@
     Access-Control-Allow-Origin = "*"
     Content-Type = "application/json"
 
-# Cache images longer (they rarely change)
 [[headers]]
   for = "/assets/images/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
-# HTML files — always revalidate
 [[headers]]
   for = "/*.html"
   [headers.values]
